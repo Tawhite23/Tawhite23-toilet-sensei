@@ -384,22 +384,6 @@
     "checks": 8
   },
   {
-    "videoId": "HriLIH7Qu6U",
-    "title": "#マリオカート8dx 普通に150CCやる",
-    "date": "2026-10-26T12:40:55Z",
-    "durationSec": 5680,
-    "at": "2026-11-13T23:49:48Z",
-    "checks": 6
-  },
-  {
-    "videoId": "oe8WZNGekoo",
-    "title": "死ぬ度にケツシバキ ステージ1~4【しょぼんのアクション】",
-    "date": "2026-10-25T12:07:44Z",
-    "durationSec": 7184,
-    "at": "2026-11-13T23:49:54Z",
-    "checks": 6
-  },
-  {
     "videoId": "lwfhz36GUDk",
     "title": "【妹に運転を教える】温厚イケメンが優しく運転をレクチャー",
     "date": "2026-10-10T11:37:27Z",
@@ -616,22 +600,6 @@
     "checks": 8
   },
   {
-    "videoId": "gGI-zmiyXrI",
-    "title": "マリオカート8顔配信",
-    "date": "2026-11-17T13:43:59Z",
-    "durationSec": 2873,
-    "at": "2026-11-25T02:53:22Z",
-    "checks": 4
-  },
-  {
-    "videoId": "Ps73C7m1oCo",
-    "title": "回線ごみ",
-    "date": "2026-11-14T07:16:52Z",
-    "durationSec": 5814,
-    "at": "2026-11-25T02:56:51Z",
-    "checks": 4
-  },
-  {
     "videoId": "PBgvDPWURoY",
     "title": "【マイクラ】ハードコア",
     "date": "2026-10-20T11:41:34Z",
@@ -736,30 +704,6 @@
     "checks": 7
   },
   {
-    "videoId": "qowbEtP6aTM",
-    "title": "【マイクラ】新企画？？",
-    "date": "2026-11-28T12:38:48Z",
-    "durationSec": 7749,
-    "at": "2026-11-28T23:56:58Z",
-    "checks": 1
-  },
-  {
-    "videoId": "QWwEMvZoCSE",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-11-28T10:58:26Z",
-    "durationSec": 5566,
-    "at": "2026-11-28T23:57:04Z",
-    "checks": 1
-  },
-  {
-    "videoId": "LH9K2CtDfT4",
-    "title": "【APEX】深夜雑談ランクやる",
-    "date": "2026-11-27T15:52:22Z",
-    "durationSec": 5090,
-    "at": "2026-11-28T23:57:10Z",
-    "checks": 2
-  },
-  {
     "videoId": "lHuNhRiSE_g",
     "title": "おトイレスポーツリゾート",
     "date": "2026-11-22T12:54:28Z",
@@ -790,5 +734,69 @@
     "durationSec": 9550,
     "at": "2026-11-28T23:57:36Z",
     "checks": 8
+  },
+  {
+    "videoId": "rko0a8d0JuU",
+    "title": "【APEX】雑談ランク",
+    "date": "2026-11-29T12:05:08Z",
+    "durationSec": 6715,
+    "at": "2026-11-30T00:44:51Z",
+    "checks": 1
+  },
+  {
+    "videoId": "qowbEtP6aTM",
+    "title": "【マイクラ】新企画？？",
+    "date": "2026-11-28T12:38:48Z",
+    "durationSec": 7749,
+    "at": "2026-11-30T00:48:20Z",
+    "checks": 2
+  },
+  {
+    "videoId": "QWwEMvZoCSE",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-11-28T10:58:26Z",
+    "durationSec": 5572,
+    "at": "2026-11-30T00:51:41Z",
+    "checks": 2
+  },
+  {
+    "videoId": "LH9K2CtDfT4",
+    "title": "【APEX】深夜雑談ランクやる",
+    "date": "2026-11-27T15:52:22Z",
+    "durationSec": 5090,
+    "at": "2026-11-30T00:55:04Z",
+    "checks": 3
+  },
+  {
+    "videoId": "gGI-zmiyXrI",
+    "title": "マリオカート8顔配信",
+    "date": "2026-11-17T13:43:59Z",
+    "durationSec": 2873,
+    "at": "2026-11-30T00:58:35Z",
+    "checks": 5
+  },
+  {
+    "videoId": "Ps73C7m1oCo",
+    "title": "回線ごみ",
+    "date": "2026-11-14T07:16:52Z",
+    "durationSec": 5814,
+    "at": "2026-11-30T01:02:09Z",
+    "checks": 5
+  },
+  {
+    "videoId": "HriLIH7Qu6U",
+    "title": "#マリオカート8dx 普通に150CCやる",
+    "date": "2026-10-26T12:40:55Z",
+    "durationSec": 5680,
+    "at": "2026-11-30T01:05:40Z",
+    "checks": 7
+  },
+  {
+    "videoId": "oe8WZNGekoo",
+    "title": "死ぬ度にケツシバキ ステージ1~4【しょぼんのアクション】",
+    "date": "2026-10-25T12:07:44Z",
+    "durationSec": 7184,
+    "at": "2026-11-30T01:08:55Z",
+    "checks": 7
   }
 ]
