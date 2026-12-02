@@ -408,14 +408,6 @@
     "checks": 8
   },
   {
-    "videoId": "MZ91yhU_YtM",
-    "title": "【マイクラ】ハードコア",
-    "date": "2026-10-28T12:05:58Z",
-    "durationSec": 8314,
-    "at": "2026-11-15T23:07:03Z",
-    "checks": 6
-  },
-  {
     "videoId": "2PVxHpZrHgA",
     "title": "【APEX】シールド割れる度にケツをシバかれる　#apex",
     "date": "2026-10-12T11:30:26Z",
@@ -542,14 +534,6 @@
     "durationSec": 4195,
     "at": "2026-11-22T23:48:42Z",
     "checks": 7
-  },
-  {
-    "videoId": "7abU7pqvZnk",
-    "title": "旧居最終回",
-    "date": "2026-11-14T07:14:17Z",
-    "durationSec": 53,
-    "at": "2026-11-24T04:19:53Z",
-    "checks": 5
   },
   {
     "videoId": "o6ALVFpohV4",
@@ -720,14 +704,6 @@
     "checks": 8
   },
   {
-    "videoId": "LH9K2CtDfT4",
-    "title": "【APEX】深夜雑談ランクやる",
-    "date": "2026-11-27T15:52:22Z",
-    "durationSec": 5090,
-    "at": "2026-11-30T00:55:04Z",
-    "checks": 3
-  },
-  {
     "videoId": "gGI-zmiyXrI",
     "title": "マリオカート8顔配信",
     "date": "2026-11-17T13:43:59Z",
@@ -760,14 +736,6 @@
     "checks": 7
   },
   {
-    "videoId": "rko0a8d0JuU",
-    "title": "【APEX】雑談ランク",
-    "date": "2026-11-29T12:05:08Z",
-    "durationSec": 6714,
-    "at": "2026-12-01T08:42:35Z",
-    "checks": 2
-  },
-  {
     "videoId": "qowbEtP6aTM",
     "title": "【マイクラ】新企画？？",
     "date": "2026-11-28T12:38:48Z",
@@ -798,5 +766,37 @@
     "durationSec": 9993,
     "at": "2026-12-01T08:42:57Z",
     "checks": 5
+  },
+  {
+    "videoId": "rko0a8d0JuU",
+    "title": "【APEX】雑談ランク",
+    "date": "2026-11-29T12:05:08Z",
+    "durationSec": 6714,
+    "at": "2026-12-02T15:18:29Z",
+    "checks": 3
+  },
+  {
+    "videoId": "LH9K2CtDfT4",
+    "title": "【APEX】深夜雑談ランクやる",
+    "date": "2026-11-27T15:52:22Z",
+    "durationSec": 5090,
+    "at": "2026-12-02T15:18:36Z",
+    "checks": 4
+  },
+  {
+    "videoId": "7abU7pqvZnk",
+    "title": "旧居最終回",
+    "date": "2026-11-14T07:14:17Z",
+    "durationSec": 53,
+    "at": "2026-12-02T15:18:43Z",
+    "checks": 6
+  },
+  {
+    "videoId": "MZ91yhU_YtM",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-10-28T12:05:58Z",
+    "durationSec": 8314,
+    "at": "2026-12-02T15:18:49Z",
+    "checks": 7
   }
 ]
