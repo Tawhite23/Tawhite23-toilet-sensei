@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-07T11:00:00Z",
+    "type": "live",
+    "title": "おトイレスポーツリゾート",
+    "videoId": "KAuB8-zpCng",
+    "thumbnail": "https://i.ytimg.com/vi/KAuB8-zpCng/maxresdefault.jpg?v=6b1052fc",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
     "date": "2026-12-06T06:00:00Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
@@ -9,31 +18,28 @@
     "status": "upcoming"
   },
   {
-    "date": "2026-12-05T12:00:00Z",
+    "date": "2026-12-05T12:08:30Z",
     "type": "live",
     "title": "【マイクラ】新企画？？",
     "videoId": "VOO_c1LKxhY",
-    "thumbnail": "https://i.ytimg.com/vi/VOO_c1LKxhY/maxresdefault.jpg?v=6b1052b1",
-    "durationSec": 0,
-    "status": "upcoming"
+    "thumbnail": "https://i.ytimg.com/vi/VOO_c1LKxhY/maxresdefault.jpg",
+    "durationSec": 7572
   },
   {
-    "date": "2026-12-05T10:30:00Z",
-    "type": "live",
-    "title": "おトイレスポーツリゾート",
-    "videoId": "KAuB8-zpCng",
-    "thumbnail": "https://i.ytimg.com/vi/KAuB8-zpCng/maxresdefault.jpg?v=6b1052fc",
-    "durationSec": 0,
-    "status": "upcoming"
-  },
-  {
-    "date": "2026-12-05T09:00:00Z",
+    "date": "2026-12-05T10:10:31Z",
     "type": "live",
     "title": "【GTA5】人は殴る",
     "videoId": "7gsWTzS0Nk8",
     "thumbnail": "https://i.ytimg.com/vi/7gsWTzS0Nk8/maxresdefault.jpg?v=6b109232",
-    "durationSec": 0,
-    "status": "upcoming"
+    "durationSec": 5966
+  },
+  {
+    "date": "2026-12-05T09:17:47Z",
+    "type": "video",
+    "title": "ロックマンで負け続けた男が最後に頼った相手 #ロックマン #おトイレ先生 #shorts",
+    "videoId": "zyXiSRCI-y4",
+    "thumbnail": "https://i.ytimg.com/vi/zyXiSRCI-y4/maxresdefault.jpg",
+    "durationSec": 27
   },
   {
     "date": "2026-12-05T02:00:23Z",
