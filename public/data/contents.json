@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-07T12:15:00Z",
+    "type": "live",
+    "title": "おトイレカート8デラックス",
+    "videoId": "vVwdqpe2kkY",
+    "thumbnail": "https://i.ytimg.com/vi/vVwdqpe2kkY/maxresdefault.jpg?v=6b1052e2",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
     "date": "2026-12-07T11:00:00Z",
     "type": "live",
     "title": "おトイレスポーツリゾート",
@@ -9,21 +18,28 @@
     "status": "upcoming"
   },
   {
-    "date": "2026-12-06T06:30:00Z",
-    "type": "live",
-    "title": "おトイレカート8デラックス",
-    "videoId": "vVwdqpe2kkY",
-    "thumbnail": "https://i.ytimg.com/vi/vVwdqpe2kkY/maxresdefault.jpg?v=6b1052e2",
-    "durationSec": 0,
-    "status": "upcoming"
+    "date": "2026-12-06T16:08:40Z",
+    "type": "video",
+    "title": "誤",
+    "videoId": "29mtMClQhZg",
+    "thumbnail": "https://i.ytimg.com/vi/29mtMClQhZg/maxresdefault.jpg",
+    "durationSec": 100
+  },
+  {
+    "date": "2026-12-06T11:00:14Z",
+    "type": "video",
+    "title": "ダメージの音を自分の声にと頼んだ男が選んだ音 #マイクラ #おトイレ先生 #shorts",
+    "videoId": "_gLY4g3_qb4",
+    "thumbnail": "https://i.ytimg.com/vi/_gLY4g3_qb4/maxresdefault.jpg",
+    "durationSec": 38
   },
   {
     "date": "2026-12-06T04:16:50Z",
     "type": "live",
     "title": "【Youtuberガチャ】俺出るまでやるかも",
     "videoId": "fhY_LeljC44",
-    "thumbnail": "https://i.ytimg.com/vi/fhY_LeljC44/maxresdefault.jpg?v=6b14e0df",
-    "durationSec": 0
+    "thumbnail": "https://i.ytimg.com/vi/fhY_LeljC44/maxresdefault.jpg",
+    "durationSec": 14245
   },
   {
     "date": "2026-12-06T02:00:08Z",
@@ -2087,7 +2103,7 @@
     "title": "#雑談 休むと思ったか！！",
     "videoId": "hpshKZ1FRzM",
     "thumbnail": "https://i.ytimg.com/vi/hpshKZ1FRzM/maxresdefault.jpg",
-    "durationSec": 3170
+    "durationSec": 3171
   },
   {
     "date": "2026-08-28T09:34:11Z",
