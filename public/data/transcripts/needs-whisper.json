@@ -1,45 +1,5 @@
 [
   {
-    "videoId": "FncUyTh1yaw",
-    "title": "全コース耐久ドパガキ大歓喜のマリオカートはこちら200CC金キノ #マリオカート8dx",
-    "date": "2026-10-03T08:32:52Z",
-    "durationSec": 19264,
-    "at": "2026-11-06T23:28:07Z",
-    "checks": 7
-  },
-  {
-    "videoId": "q4i7xNHrISY",
-    "title": "#マイクラ参加型  とりあえず鉄1万",
-    "date": "2026-09-04T11:19:26Z",
-    "durationSec": 21006,
-    "at": "2026-11-06T23:28:14Z",
-    "checks": 8
-  },
-  {
-    "videoId": "Xqdf4cyAW60",
-    "title": "#マリオカート8dx お前らいつもありがとう",
-    "date": "2026-09-03T11:55:14Z",
-    "durationSec": 10771,
-    "at": "2026-11-06T23:28:20Z",
-    "checks": 8
-  },
-  {
-    "videoId": "mks2mq8di1M",
-    "title": "APEX ランクプラチナ2まで頑張る",
-    "date": "2025-08-23T05:38:04Z",
-    "durationSec": 7553,
-    "at": "2026-11-06T23:28:27Z",
-    "checks": 8
-  },
-  {
-    "videoId": "mJ5tYMdxYoM",
-    "title": "APEX 基本ソロランク プラチナ3行くまで",
-    "date": "2025-08-22T15:40:00Z",
-    "durationSec": 42897,
-    "at": "2026-11-06T23:28:34Z",
-    "checks": 8
-  },
-  {
     "videoId": "SxFXfcHKvjE",
     "title": "【レゴブロック参加型】1作目ついに完成？？！！",
     "date": "2026-10-04T10:59:28Z",
@@ -182,14 +142,6 @@
     "durationSec": 8653,
     "at": "2026-11-20T00:52:36Z",
     "checks": 7
-  },
-  {
-    "videoId": "9U7jiMrB-ek",
-    "title": "第一回おトイレオークション",
-    "date": "2026-11-01T12:40:29Z",
-    "durationSec": 4507,
-    "at": "2026-11-21T00:10:39Z",
-    "checks": 6
   },
   {
     "videoId": "TW5t9YIGaOQ",
@@ -430,14 +382,6 @@
     "durationSec": 9993,
     "at": "2026-12-01T08:42:57Z",
     "checks": 5
-  },
-  {
-    "videoId": "LH9K2CtDfT4",
-    "title": "【APEX】深夜雑談ランクやる",
-    "date": "2026-11-27T15:52:22Z",
-    "durationSec": 5090,
-    "at": "2026-12-02T15:18:36Z",
-    "checks": 4
   },
   {
     "videoId": "7abU7pqvZnk",
@@ -688,30 +632,6 @@
     "checks": 9
   },
   {
-    "videoId": "VOO_c1LKxhY",
-    "title": "【マイクラ】新企画？？",
-    "date": "2026-12-05T12:08:30Z",
-    "durationSec": 7572,
-    "at": "2026-12-06T00:30:54Z",
-    "checks": 1
-  },
-  {
-    "videoId": "7gsWTzS0Nk8",
-    "title": "【GTA5】人は殴る",
-    "date": "2026-12-05T10:10:31Z",
-    "durationSec": 5966,
-    "at": "2026-12-06T00:31:01Z",
-    "checks": 1
-  },
-  {
-    "videoId": "pGP5lCMGNhU",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-03T12:33:21Z",
-    "durationSec": 6385,
-    "at": "2026-12-06T00:31:09Z",
-    "checks": 2
-  },
-  {
     "videoId": "7gwMnfxNkG4",
     "title": "【マイクラ】ハードコア",
     "date": "2026-11-24T13:21:01Z",
@@ -821,6 +741,94 @@
     "date": "2025-08-23T13:26:00Z",
     "durationSec": 3622,
     "at": "2026-12-06T00:32:39Z",
+    "checks": 9
+  },
+  {
+    "videoId": "fhY_LeljC44",
+    "title": "【Youtuberガチャ】俺出るまでやるかも",
+    "date": "2026-12-06T04:16:50Z",
+    "durationSec": 14245,
+    "at": "2026-12-07T00:34:58Z",
+    "checks": 1
+  },
+  {
+    "videoId": "VOO_c1LKxhY",
+    "title": "【マイクラ】新企画？？",
+    "date": "2026-12-05T12:08:30Z",
+    "durationSec": 7572,
+    "at": "2026-12-07T00:35:04Z",
+    "checks": 2
+  },
+  {
+    "videoId": "7gsWTzS0Nk8",
+    "title": "【GTA5】人は殴る",
+    "date": "2026-12-05T10:10:31Z",
+    "durationSec": 5946,
+    "at": "2026-12-07T00:35:10Z",
+    "checks": 2
+  },
+  {
+    "videoId": "pGP5lCMGNhU",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-03T12:33:21Z",
+    "durationSec": 6385,
+    "at": "2026-12-07T00:35:15Z",
+    "checks": 3
+  },
+  {
+    "videoId": "LH9K2CtDfT4",
+    "title": "【APEX】深夜雑談ランクやる",
+    "date": "2026-11-27T15:52:22Z",
+    "durationSec": 5090,
+    "at": "2026-12-07T00:35:22Z",
+    "checks": 5
+  },
+  {
+    "videoId": "9U7jiMrB-ek",
+    "title": "第一回おトイレオークション",
+    "date": "2026-11-01T12:40:29Z",
+    "durationSec": 4507,
+    "at": "2026-12-07T00:35:27Z",
+    "checks": 7
+  },
+  {
+    "videoId": "FncUyTh1yaw",
+    "title": "全コース耐久ドパガキ大歓喜のマリオカートはこちら200CC金キノ #マリオカート8dx",
+    "date": "2026-10-03T08:32:52Z",
+    "durationSec": 19264,
+    "at": "2026-12-07T00:35:33Z",
+    "checks": 8
+  },
+  {
+    "videoId": "q4i7xNHrISY",
+    "title": "#マイクラ参加型  とりあえず鉄1万",
+    "date": "2026-09-04T11:19:26Z",
+    "durationSec": 21006,
+    "at": "2026-12-07T00:35:39Z",
+    "checks": 9
+  },
+  {
+    "videoId": "Xqdf4cyAW60",
+    "title": "#マリオカート8dx お前らいつもありがとう",
+    "date": "2026-09-03T11:55:14Z",
+    "durationSec": 10771,
+    "at": "2026-12-07T00:35:45Z",
+    "checks": 9
+  },
+  {
+    "videoId": "mks2mq8di1M",
+    "title": "APEX ランクプラチナ2まで頑張る",
+    "date": "2025-08-23T05:38:04Z",
+    "durationSec": 7553,
+    "at": "2026-12-07T00:35:51Z",
+    "checks": 9
+  },
+  {
+    "videoId": "mJ5tYMdxYoM",
+    "title": "APEX 基本ソロランク プラチナ3行くまで",
+    "date": "2025-08-22T15:40:00Z",
+    "durationSec": 42897,
+    "at": "2026-12-07T00:35:56Z",
     "checks": 9
   }
 ]
