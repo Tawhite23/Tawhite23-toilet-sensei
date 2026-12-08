@@ -344,22 +344,6 @@
     "checks": 8
   },
   {
-    "videoId": "gGI-zmiyXrI",
-    "title": "マリオカート8顔配信",
-    "date": "2026-11-17T13:43:59Z",
-    "durationSec": 2873,
-    "at": "2026-11-30T00:58:35Z",
-    "checks": 5
-  },
-  {
-    "videoId": "Ps73C7m1oCo",
-    "title": "回線ごみ",
-    "date": "2026-11-14T07:16:52Z",
-    "durationSec": 5814,
-    "at": "2026-11-30T01:02:09Z",
-    "checks": 5
-  },
-  {
     "videoId": "HriLIH7Qu6U",
     "title": "#マリオカート8dx 普通に150CCやる",
     "date": "2026-10-26T12:40:55Z",
@@ -398,22 +382,6 @@
     "durationSec": 8314,
     "at": "2026-12-02T15:18:49Z",
     "checks": 7
-  },
-  {
-    "videoId": "qowbEtP6aTM",
-    "title": "【マイクラ】新企画？？",
-    "date": "2026-11-28T12:38:48Z",
-    "durationSec": 7749,
-    "at": "2026-12-03T19:55:05Z",
-    "checks": 4
-  },
-  {
-    "videoId": "QWwEMvZoCSE",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-11-28T10:58:26Z",
-    "durationSec": 5572,
-    "at": "2026-12-03T19:55:12Z",
-    "checks": 4
   },
   {
     "videoId": "lHuNhRiSE_g",
@@ -744,30 +712,6 @@
     "checks": 9
   },
   {
-    "videoId": "fhY_LeljC44",
-    "title": "【Youtuberガチャ】俺出るまでやるかも",
-    "date": "2026-12-06T04:16:50Z",
-    "durationSec": 14245,
-    "at": "2026-12-07T00:34:58Z",
-    "checks": 1
-  },
-  {
-    "videoId": "VOO_c1LKxhY",
-    "title": "【マイクラ】新企画？？",
-    "date": "2026-12-05T12:08:30Z",
-    "durationSec": 7572,
-    "at": "2026-12-07T00:35:04Z",
-    "checks": 2
-  },
-  {
-    "videoId": "7gsWTzS0Nk8",
-    "title": "【GTA5】人は殴る",
-    "date": "2026-12-05T10:10:31Z",
-    "durationSec": 5946,
-    "at": "2026-12-07T00:35:10Z",
-    "checks": 2
-  },
-  {
     "videoId": "pGP5lCMGNhU",
     "title": "おトイレカート8デラックス",
     "date": "2026-12-03T12:33:21Z",
@@ -830,5 +774,77 @@
     "durationSec": 42897,
     "at": "2026-12-07T00:35:56Z",
     "checks": 9
+  },
+  {
+    "videoId": "vVwdqpe2kkY",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-07T12:22:41Z",
+    "durationSec": 5916,
+    "at": "2026-12-08T06:15:45Z",
+    "checks": 1
+  },
+  {
+    "videoId": "KAuB8-zpCng",
+    "title": "おトイレスポーツリゾート",
+    "date": "2026-12-07T11:18:09Z",
+    "durationSec": 3336,
+    "at": "2026-12-08T06:15:51Z",
+    "checks": 1
+  },
+  {
+    "videoId": "fhY_LeljC44",
+    "title": "【Youtuberガチャ】俺出るまでやるかも",
+    "date": "2026-12-06T04:16:50Z",
+    "durationSec": 14245,
+    "at": "2026-12-08T06:15:57Z",
+    "checks": 2
+  },
+  {
+    "videoId": "VOO_c1LKxhY",
+    "title": "【マイクラ】新企画？？",
+    "date": "2026-12-05T12:08:30Z",
+    "durationSec": 7572,
+    "at": "2026-12-08T06:16:03Z",
+    "checks": 3
+  },
+  {
+    "videoId": "7gsWTzS0Nk8",
+    "title": "【GTA5】人は殴る",
+    "date": "2026-12-05T10:10:31Z",
+    "durationSec": 5946,
+    "at": "2026-12-08T06:16:08Z",
+    "checks": 3
+  },
+  {
+    "videoId": "qowbEtP6aTM",
+    "title": "【マイクラ】新企画？？",
+    "date": "2026-11-28T12:38:48Z",
+    "durationSec": 7749,
+    "at": "2026-12-08T06:16:14Z",
+    "checks": 5
+  },
+  {
+    "videoId": "QWwEMvZoCSE",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-11-28T10:58:26Z",
+    "durationSec": 5572,
+    "at": "2026-12-08T06:16:20Z",
+    "checks": 5
+  },
+  {
+    "videoId": "gGI-zmiyXrI",
+    "title": "マリオカート8顔配信",
+    "date": "2026-11-17T13:43:59Z",
+    "durationSec": 2873,
+    "at": "2026-12-08T06:16:26Z",
+    "checks": 6
+  },
+  {
+    "videoId": "Ps73C7m1oCo",
+    "title": "回線ごみ",
+    "date": "2026-11-14T07:16:52Z",
+    "durationSec": 5814,
+    "at": "2026-12-08T06:16:31Z",
+    "checks": 6
   }
 ]
