@@ -480,14 +480,6 @@
     "checks": 9
   },
   {
-    "videoId": "rko0a8d0JuU",
-    "title": "【APEX】雑談ランク",
-    "date": "2026-11-29T12:05:08Z",
-    "durationSec": 6714,
-    "at": "2026-12-05T01:17:18Z",
-    "checks": 4
-  },
-  {
     "videoId": "MXScyBO9XSU",
     "title": "【マイクラ】雑談しながらみんたでハードコア",
     "date": "2026-10-02T12:15:24Z",
@@ -712,14 +704,6 @@
     "checks": 9
   },
   {
-    "videoId": "pGP5lCMGNhU",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-03T12:33:21Z",
-    "durationSec": 6385,
-    "at": "2026-12-07T00:35:15Z",
-    "checks": 3
-  },
-  {
     "videoId": "LH9K2CtDfT4",
     "title": "【APEX】深夜雑談ランクやる",
     "date": "2026-11-27T15:52:22Z",
@@ -776,22 +760,6 @@
     "checks": 9
   },
   {
-    "videoId": "vVwdqpe2kkY",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-07T12:22:41Z",
-    "durationSec": 5916,
-    "at": "2026-12-08T06:15:45Z",
-    "checks": 1
-  },
-  {
-    "videoId": "KAuB8-zpCng",
-    "title": "おトイレスポーツリゾート",
-    "date": "2026-12-07T11:18:09Z",
-    "durationSec": 3336,
-    "at": "2026-12-08T06:15:51Z",
-    "checks": 1
-  },
-  {
     "videoId": "fhY_LeljC44",
     "title": "【Youtuberガチャ】俺出るまでやるかも",
     "date": "2026-12-06T04:16:50Z",
@@ -846,5 +814,37 @@
     "durationSec": 5814,
     "at": "2026-12-08T06:16:31Z",
     "checks": 6
+  },
+  {
+    "videoId": "vVwdqpe2kkY",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-07T12:22:41Z",
+    "durationSec": 5899,
+    "at": "2026-12-09T03:55:51Z",
+    "checks": 2
+  },
+  {
+    "videoId": "KAuB8-zpCng",
+    "title": "おトイレスポーツリゾート",
+    "date": "2026-12-07T11:18:09Z",
+    "durationSec": 3336,
+    "at": "2026-12-09T03:55:56Z",
+    "checks": 2
+  },
+  {
+    "videoId": "pGP5lCMGNhU",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-03T12:33:21Z",
+    "durationSec": 6385,
+    "at": "2026-12-09T03:56:02Z",
+    "checks": 4
+  },
+  {
+    "videoId": "rko0a8d0JuU",
+    "title": "【APEX】雑談ランク",
+    "date": "2026-11-29T12:05:08Z",
+    "durationSec": 6714,
+    "at": "2026-12-09T03:56:08Z",
+    "checks": 5
   }
 ]
