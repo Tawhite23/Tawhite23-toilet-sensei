@@ -1,21 +1,35 @@
 [
   {
-    "date": "2026-12-10T12:30:00Z",
+    "date": "2026-12-10T12:56:57Z",
     "type": "live",
     "title": "【マイクラ】ハードコア",
     "videoId": "V59uuD4gM7U",
     "thumbnail": "https://i.ytimg.com/vi/V59uuD4gM7U/maxresdefault.jpg?v=6b191da4",
-    "durationSec": 0,
-    "status": "upcoming"
+    "durationSec": 6942
   },
   {
-    "date": "2026-12-10T11:00:00Z",
+    "date": "2026-12-10T12:35:53Z",
+    "type": "video",
+    "title": "もし1秒ごとに、おトイレ先生が2倍に増えたら？ #もしも #思考実験 #shorts",
+    "videoId": "3uvDnxHNSsY",
+    "thumbnail": "https://i.ytimg.com/vi/3uvDnxHNSsY/maxresdefault.jpg",
+    "durationSec": 24
+  },
+  {
+    "date": "2026-12-10T11:17:41Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
     "videoId": "XaYJeskQuEQ",
     "thumbnail": "https://i.ytimg.com/vi/XaYJeskQuEQ/maxresdefault.jpg?v=6b191d8a",
-    "durationSec": 0,
-    "status": "upcoming"
+    "durationSec": 5174
+  },
+  {
+    "date": "2026-12-10T09:00:27Z",
+    "type": "video",
+    "title": "「結婚してたの？」と聞かれた男の自己紹介 #YouTuberガチャ #おトイレ先生 #shorts",
+    "videoId": "Jconzc1ie0g",
+    "thumbnail": "https://i.ytimg.com/vi/Jconzc1ie0g/maxresdefault.jpg",
+    "durationSec": 32
   },
   {
     "date": "2026-12-10T02:00:20Z",
