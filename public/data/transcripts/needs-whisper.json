@@ -328,22 +328,6 @@
     "checks": 7
   },
   {
-    "videoId": "lHuNhRiSE_g",
-    "title": "おトイレスポーツリゾート",
-    "date": "2026-11-22T12:54:28Z",
-    "durationSec": 4842,
-    "at": "2026-12-03T19:55:18Z",
-    "checks": 5
-  },
-  {
-    "videoId": "X8gM0o4lSuo",
-    "title": "【APEX】雑談ランクやる",
-    "date": "2026-11-22T10:49:40Z",
-    "durationSec": 7288,
-    "at": "2026-12-03T19:55:24Z",
-    "checks": 5
-  },
-  {
     "videoId": "2Qy9VXDTYwU",
     "title": "俺の心はいつも150CC",
     "date": "2026-10-30T12:02:48Z",
@@ -752,30 +736,6 @@
     "checks": 5
   },
   {
-    "videoId": "vVwdqpe2kkY",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-07T12:22:41Z",
-    "durationSec": 5899,
-    "at": "2026-12-10T07:53:12Z",
-    "checks": 3
-  },
-  {
-    "videoId": "KAuB8-zpCng",
-    "title": "おトイレスポーツリゾート",
-    "date": "2026-12-07T11:18:09Z",
-    "durationSec": 3336,
-    "at": "2026-12-10T07:53:17Z",
-    "checks": 3
-  },
-  {
-    "videoId": "fhY_LeljC44",
-    "title": "【Youtuberガチャ】俺出るまでやるかも",
-    "date": "2026-12-06T04:16:50Z",
-    "durationSec": 14245,
-    "at": "2026-12-10T07:53:23Z",
-    "checks": 3
-  },
-  {
     "videoId": "VOO_c1LKxhY",
     "title": "【マイクラ】新企画？？",
     "date": "2026-12-05T12:08:30Z",
@@ -832,22 +792,6 @@
     "checks": 9
   },
   {
-    "videoId": "V59uuD4gM7U",
-    "title": "【マイクラ】ハードコア",
-    "date": "2026-12-10T12:56:57Z",
-    "durationSec": 6942,
-    "at": "2026-12-11T09:24:44Z",
-    "checks": 1
-  },
-  {
-    "videoId": "XaYJeskQuEQ",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-10T11:17:41Z",
-    "durationSec": 5174,
-    "at": "2026-12-11T09:24:49Z",
-    "checks": 1
-  },
-  {
     "videoId": "cFv2SROe-fo",
     "title": "【マイクラ】1ダメージ受けたらケツシバキ　エンドラ討伐",
     "date": "2026-10-06T11:32:38Z",
@@ -862,5 +806,61 @@
     "durationSec": 11662,
     "at": "2026-12-11T09:24:59Z",
     "checks": 9
+  },
+  {
+    "videoId": "V59uuD4gM7U",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-12-10T12:56:57Z",
+    "durationSec": 6937,
+    "at": "2026-12-12T09:54:48Z",
+    "checks": 2
+  },
+  {
+    "videoId": "XaYJeskQuEQ",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-10T11:17:41Z",
+    "durationSec": 5159,
+    "at": "2026-12-12T09:54:54Z",
+    "checks": 2
+  },
+  {
+    "videoId": "vVwdqpe2kkY",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-07T12:22:41Z",
+    "durationSec": 5899,
+    "at": "2026-12-12T09:55:00Z",
+    "checks": 4
+  },
+  {
+    "videoId": "KAuB8-zpCng",
+    "title": "おトイレスポーツリゾート",
+    "date": "2026-12-07T11:18:09Z",
+    "durationSec": 3336,
+    "at": "2026-12-12T09:55:06Z",
+    "checks": 4
+  },
+  {
+    "videoId": "fhY_LeljC44",
+    "title": "【Youtuberガチャ】俺出るまでやるかも",
+    "date": "2026-12-06T04:16:50Z",
+    "durationSec": 14245,
+    "at": "2026-12-12T09:55:13Z",
+    "checks": 4
+  },
+  {
+    "videoId": "lHuNhRiSE_g",
+    "title": "おトイレスポーツリゾート",
+    "date": "2026-11-22T12:54:28Z",
+    "durationSec": 4842,
+    "at": "2026-12-12T09:55:19Z",
+    "checks": 6
+  },
+  {
+    "videoId": "X8gM0o4lSuo",
+    "title": "【APEX】雑談ランクやる",
+    "date": "2026-11-22T10:49:40Z",
+    "durationSec": 7288,
+    "at": "2026-12-12T09:55:25Z",
+    "checks": 6
   }
 ]
