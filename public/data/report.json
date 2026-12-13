@@ -1,10 +1,10 @@
 {
   "2026-12": {
-    "liveCount": 8,
-    "videoCount": 31,
-    "totalDurationSec": 56994,
-    "subscriberCount": 450,
-    "viewCount": 461366
+    "liveCount": 10,
+    "videoCount": 35,
+    "totalDurationSec": 70215,
+    "subscriberCount": 452,
+    "viewCount": 464630
   },
   "2026-11": {
     "liveCount": 13,
@@ -16,7 +16,7 @@
   "2026-10": {
     "liveCount": 22,
     "videoCount": 64,
-    "totalDurationSec": 191972,
+    "totalDurationSec": 191973,
     "subscriberCount": 403,
     "viewCount": 286290
   },
