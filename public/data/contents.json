@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-13T12:00:00Z",
+    "type": "live",
+    "title": "おトイレカート8デラックス",
+    "videoId": "lHqrSvEgC88",
+    "thumbnail": "https://i.ytimg.com/vi/lHqrSvEgC88/maxresdefault.jpg?v=6b1d776e",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-13T08:00:00Z",
+    "type": "live",
+    "title": "【APEX】おトイレPEX",
+    "videoId": "NkFBj73QcOA",
+    "thumbnail": "https://i.ytimg.com/vi/NkFBj73QcOA/maxresdefault.jpg?v=6b1d77c1",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
     "date": "2026-12-13T06:00:00Z",
     "type": "live",
     "title": "おトイレアーチェリー部",
@@ -9,22 +27,36 @@
     "status": "upcoming"
   },
   {
-    "date": "2026-12-12T12:00:00Z",
+    "date": "2026-12-13T02:00:39Z",
+    "type": "video",
+    "title": "風呂に入らない男が後悔している理由 #マリオカート #おトイレ先生 #shorts",
+    "videoId": "culTBIc-UYM",
+    "thumbnail": "https://i.ytimg.com/vi/culTBIc-UYM/maxresdefault.jpg",
+    "durationSec": 35
+  },
+  {
+    "date": "2026-12-12T12:08:35Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
     "videoId": "6uxOjpRER_I",
-    "thumbnail": "https://i.ytimg.com/vi/6uxOjpRER_I/maxresdefault.jpg?v=6b1c40f8",
-    "durationSec": 0,
-    "status": "upcoming"
+    "thumbnail": "https://i.ytimg.com/vi/6uxOjpRER_I/maxresdefault.jpg",
+    "durationSec": 6964
   },
   {
-    "date": "2026-12-12T10:15:00Z",
+    "date": "2026-12-12T11:00:37Z",
+    "type": "video",
+    "title": "「チートは好きじゃない」と言った男の1時間後 #GTA5 #おトイレ先生 #shorts",
+    "videoId": "UGaUzJSFHIA",
+    "thumbnail": "https://i.ytimg.com/vi/UGaUzJSFHIA/maxresdefault.jpg",
+    "durationSec": 34
+  },
+  {
+    "date": "2026-12-12T10:19:58Z",
     "type": "live",
     "title": "【マイクラ】ハードコア",
     "videoId": "h823luD6sHc",
-    "thumbnail": "https://i.ytimg.com/vi/h823luD6sHc/maxresdefault.jpg?v=6b1c410b",
-    "durationSec": 0,
-    "status": "upcoming"
+    "thumbnail": "https://i.ytimg.com/vi/h823luD6sHc/maxresdefault.jpg",
+    "durationSec": 6134
   },
   {
     "date": "2026-12-12T02:00:31Z",
@@ -968,7 +1000,7 @@
     "title": "【マイクラ】ハードコア",
     "videoId": "wP1mG5zFLFE",
     "thumbnail": "https://i.ytimg.com/vi/wP1mG5zFLFE/maxresdefault.jpg",
-    "durationSec": 13773
+    "durationSec": 13774
   },
   {
     "date": "2026-10-24T09:00:16Z",
