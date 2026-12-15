@@ -1,11 +1,62 @@
 [
   {
+    "date": "2026-12-19T12:00:00Z",
+    "type": "live",
+    "title": "おトイレカート8デラックス",
+    "videoId": "R8hIuNmIxkI",
+    "thumbnail": "https://i.ytimg.com/vi/R8hIuNmIxkI/maxresdefault.jpg?v=6b2001d3",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-19T10:00:00Z",
+    "type": "live",
+    "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
+    "videoId": "OMYDWMynUWM",
+    "thumbnail": "https://i.ytimg.com/vi/OMYDWMynUWM/maxresdefault.jpg?v=6b200189",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-17T12:00:00Z",
+    "type": "live",
+    "title": "おトイレカート8デラックス",
+    "videoId": "u3G0wvE72fE",
+    "thumbnail": "https://i.ytimg.com/vi/u3G0wvE72fE/maxresdefault.jpg?v=6b20015c",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-15T12:22:33Z",
+    "type": "live",
+    "title": "【マイクラ】ハードコア",
+    "videoId": "VeEKLIQxYHk",
+    "thumbnail": "https://i.ytimg.com/vi/VeEKLIQxYHk/maxresdefault.jpg?v=6b200139",
+    "durationSec": 0
+  },
+  {
+    "date": "2026-12-15T09:00:25Z",
+    "type": "video",
+    "title": "人の車を「借りた」男がひかれた時に言ったこと #GTA5 #おトイレ先生 #shorts",
+    "videoId": "jQ6RbPw-zuI",
+    "thumbnail": "https://i.ytimg.com/vi/jQ6RbPw-zuI/maxresdefault.jpg",
+    "durationSec": 33
+  },
+  {
+    "date": "2026-12-15T02:00:31Z",
+    "type": "video",
+    "title": "最終ラップで7位に落ちた男の結末 #マリオカート #おトイレ先生 #shorts",
+    "videoId": "0p5lYm5UJu0",
+    "thumbnail": "https://i.ytimg.com/vi/0p5lYm5UJu0/maxresdefault.jpg",
+    "durationSec": 29
+  },
+  {
     "date": "2026-12-14T11:38:17Z",
     "type": "live",
     "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
     "videoId": "PlmB2Imlo04",
-    "thumbnail": "https://i.ytimg.com/vi/PlmB2Imlo04/maxresdefault.jpg?v=6b1fc974",
-    "durationSec": 0
+    "thumbnail": "https://i.ytimg.com/vi/PlmB2Imlo04/maxresdefault.jpg",
+    "durationSec": 8663
   },
   {
     "date": "2026-12-14T11:00:16Z",
