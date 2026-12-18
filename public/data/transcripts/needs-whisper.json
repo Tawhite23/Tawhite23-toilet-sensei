@@ -1,21 +1,5 @@
 [
   {
-    "videoId": "PWmdfiQG4Es",
-    "title": "第2回ゲオで1番安いゲームをやる switchソフト編",
-    "date": "2026-10-13T12:05:31Z",
-    "durationSec": 4453,
-    "at": "2026-11-18T01:14:29Z",
-    "checks": 7
-  },
-  {
-    "videoId": "fyctJSfEx5Y",
-    "title": "#マリオカート8dx 第2回全コース耐久やります",
-    "date": "2026-09-13T07:04:11Z",
-    "durationSec": 23113,
-    "at": "2026-11-18T01:14:36Z",
-    "checks": 8
-  },
-  {
     "videoId": "45rSuqajyOg",
     "title": "#雑談 第1回企画妄想会",
     "date": "2026-09-15T12:47:33Z",
@@ -262,14 +246,6 @@
     "durationSec": 7184,
     "at": "2026-11-30T01:08:55Z",
     "checks": 7
-  },
-  {
-    "videoId": "7abU7pqvZnk",
-    "title": "旧居最終回",
-    "date": "2026-11-14T07:14:17Z",
-    "durationSec": 53,
-    "at": "2026-12-02T15:18:43Z",
-    "checks": 6
   },
   {
     "videoId": "MZ91yhU_YtM",
@@ -896,22 +872,6 @@
     "checks": 5
   },
   {
-    "videoId": "SYcNsQ06fTA",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-17T12:19:36Z",
-    "durationSec": 6100,
-    "at": "2026-12-17T22:25:55Z",
-    "checks": 1
-  },
-  {
-    "videoId": "u3G0wvE72fE",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-17T12:17:56Z",
-    "durationSec": 27,
-    "at": "2026-12-17T22:26:00Z",
-    "checks": 1
-  },
-  {
     "videoId": "VeEKLIQxYHk",
     "title": "【マイクラ】ハードコア",
     "date": "2026-12-15T12:22:33Z",
@@ -950,5 +910,45 @@
     "durationSec": 6714,
     "at": "2026-12-17T22:26:30Z",
     "checks": 6
+  },
+  {
+    "videoId": "SYcNsQ06fTA",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-17T12:19:36Z",
+    "durationSec": 6016,
+    "at": "2026-12-18T22:23:25Z",
+    "checks": 2
+  },
+  {
+    "videoId": "u3G0wvE72fE",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-17T12:17:56Z",
+    "durationSec": 27,
+    "at": "2026-12-18T22:23:31Z",
+    "checks": 2
+  },
+  {
+    "videoId": "7abU7pqvZnk",
+    "title": "旧居最終回",
+    "date": "2026-11-14T07:14:17Z",
+    "durationSec": 53,
+    "at": "2026-12-18T22:23:36Z",
+    "checks": 7
+  },
+  {
+    "videoId": "PWmdfiQG4Es",
+    "title": "第2回ゲオで1番安いゲームをやる switchソフト編",
+    "date": "2026-10-13T12:05:31Z",
+    "durationSec": 4453,
+    "at": "2026-12-18T22:23:42Z",
+    "checks": 8
+  },
+  {
+    "videoId": "fyctJSfEx5Y",
+    "title": "#マリオカート8dx 第2回全コース耐久やります",
+    "date": "2026-09-13T07:04:11Z",
+    "durationSec": 23113,
+    "at": "2026-12-18T22:23:48Z",
+    "checks": 9
   }
 ]
