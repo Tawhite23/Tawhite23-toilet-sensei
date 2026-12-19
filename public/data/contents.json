@@ -9,13 +9,20 @@
     "status": "upcoming"
   },
   {
-    "date": "2026-12-19T10:00:00Z",
+    "date": "2026-12-19T10:14:16Z",
     "type": "live",
     "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
     "videoId": "OMYDWMynUWM",
     "thumbnail": "https://i.ytimg.com/vi/OMYDWMynUWM/maxresdefault.jpg?v=6b200189",
-    "durationSec": 0,
-    "status": "upcoming"
+    "durationSec": 0
+  },
+  {
+    "date": "2026-12-19T09:30:35Z",
+    "type": "video",
+    "title": "自分のガチャを回した男が怒り続けた理由 #ガチャ #おトイレ先生 #shorts",
+    "videoId": "417eSozEUgw",
+    "thumbnail": "https://i.ytimg.com/vi/417eSozEUgw/maxresdefault.jpg",
+    "durationSec": 30
   },
   {
     "date": "2026-12-19T02:00:02Z",
