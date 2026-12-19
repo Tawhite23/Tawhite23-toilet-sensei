@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T19:56:21.923Z",
+  "generatedAt": "2026-12-19T19:13:35.126Z",
   "current": {
     "ym": "2026-12",
-    "subscriberCount": 472,
-    "viewCount": 497795
+    "subscriberCount": 474,
+    "viewCount": 500649
   },
   "entries": [
     {
@@ -106,6 +106,17 @@
       "event": "総再生数 40万回 達成",
       "detail": "総再生数の最上位桁が繰り上がりました。",
       "firstSeenAt": "2026-12-04T22:40:16.887Z"
+    },
+    {
+      "id": "views-500000",
+      "kind": "milestone",
+      "metric": "views",
+      "value": 500000,
+      "date": "2026-12-20",
+      "approx": false,
+      "event": "総再生数 50万回 達成",
+      "detail": "総再生数の最上位桁が繰り上がりました。",
+      "firstSeenAt": "2026-12-19T19:13:35.126Z"
     }
   ]
 }
