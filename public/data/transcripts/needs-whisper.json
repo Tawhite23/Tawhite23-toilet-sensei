@@ -1,29 +1,5 @@
 [
   {
-    "videoId": "45rSuqajyOg",
-    "title": "#雑談 第1回企画妄想会",
-    "date": "2026-09-15T12:47:33Z",
-    "durationSec": 7431,
-    "at": "2026-11-19T00:42:42Z",
-    "checks": 8
-  },
-  {
-    "videoId": "rJRITAw1sOs",
-    "title": "#マイクラ参加型 ブルームアドオン",
-    "date": "2026-09-14T11:40:14Z",
-    "durationSec": 10330,
-    "at": "2026-11-19T00:42:48Z",
-    "checks": 8
-  },
-  {
-    "videoId": "0ym3Apo7otY",
-    "title": "#apex参加型   今度こそ",
-    "date": "2026-09-14T10:01:38Z",
-    "durationSec": 5794,
-    "at": "2026-11-19T00:42:53Z",
-    "checks": 8
-  },
-  {
     "videoId": "zb7S0iYwHRQ",
     "title": "反省",
     "date": "2026-10-17T00:58:07Z",
@@ -808,46 +784,6 @@
     "checks": 8
   },
   {
-    "videoId": "lHqrSvEgC88",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-13T12:15:09Z",
-    "durationSec": 10114,
-    "at": "2026-12-17T00:33:17Z",
-    "checks": 3
-  },
-  {
-    "videoId": "tC4dhlJCoCY",
-    "title": "【Youtuberガチャ】全部俺！？？",
-    "date": "2026-12-13T10:23:13Z",
-    "durationSec": 6551,
-    "at": "2026-12-17T00:33:22Z",
-    "checks": 3
-  },
-  {
-    "videoId": "M96dOUEIt6g",
-    "title": "【Youtuberガチャ】全部俺！？？",
-    "date": "2026-12-13T10:18:09Z",
-    "durationSec": 200,
-    "at": "2026-12-17T00:33:28Z",
-    "checks": 3
-  },
-  {
-    "videoId": "NkFBj73QcOA",
-    "title": "【APEX】おトイレPEX",
-    "date": "2026-12-13T08:06:30Z",
-    "durationSec": 5278,
-    "at": "2026-12-17T00:33:33Z",
-    "checks": 3
-  },
-  {
-    "videoId": "PlwdpI2_ha0",
-    "title": "おトイレアーチェリー部",
-    "date": "2026-12-13T06:18:34Z",
-    "durationSec": 5830,
-    "at": "2026-12-17T00:33:39Z",
-    "checks": 3
-  },
-  {
     "videoId": "vVwdqpe2kkY",
     "title": "おトイレカート8デラックス",
     "date": "2026-12-07T12:22:41Z",
@@ -949,6 +885,78 @@
     "date": "2026-09-13T07:04:11Z",
     "durationSec": 23113,
     "at": "2026-12-18T22:23:48Z",
+    "checks": 9
+  },
+  {
+    "videoId": "OMYDWMynUWM",
+    "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
+    "date": "2026-12-19T10:14:16Z",
+    "durationSec": 14881,
+    "at": "2026-12-19T21:39:42Z",
+    "checks": 1
+  },
+  {
+    "videoId": "lHqrSvEgC88",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-13T12:15:09Z",
+    "durationSec": 10114,
+    "at": "2026-12-19T21:40:04Z",
+    "checks": 4
+  },
+  {
+    "videoId": "tC4dhlJCoCY",
+    "title": "【Youtuberガチャ】全部俺！？？",
+    "date": "2026-12-13T10:23:13Z",
+    "durationSec": 6551,
+    "at": "2026-12-19T21:40:25Z",
+    "checks": 4
+  },
+  {
+    "videoId": "M96dOUEIt6g",
+    "title": "【Youtuberガチャ】全部俺！？？",
+    "date": "2026-12-13T10:18:09Z",
+    "durationSec": 200,
+    "at": "2026-12-19T21:40:40Z",
+    "checks": 4
+  },
+  {
+    "videoId": "NkFBj73QcOA",
+    "title": "【APEX】おトイレPEX",
+    "date": "2026-12-13T08:06:30Z",
+    "durationSec": 5278,
+    "at": "2026-12-19T21:41:01Z",
+    "checks": 4
+  },
+  {
+    "videoId": "PlwdpI2_ha0",
+    "title": "おトイレアーチェリー部",
+    "date": "2026-12-13T06:18:34Z",
+    "durationSec": 5830,
+    "at": "2026-12-19T21:41:19Z",
+    "checks": 4
+  },
+  {
+    "videoId": "45rSuqajyOg",
+    "title": "#雑談 第1回企画妄想会",
+    "date": "2026-09-15T12:47:33Z",
+    "durationSec": 7432,
+    "at": "2026-12-19T21:41:38Z",
+    "checks": 9
+  },
+  {
+    "videoId": "rJRITAw1sOs",
+    "title": "#マイクラ参加型 ブルームアドオン",
+    "date": "2026-09-14T11:40:14Z",
+    "durationSec": 10330,
+    "at": "2026-12-19T21:41:59Z",
+    "checks": 9
+  },
+  {
+    "videoId": "0ym3Apo7otY",
+    "title": "#apex参加型   今度こそ",
+    "date": "2026-09-14T10:01:38Z",
+    "durationSec": 5794,
+    "at": "2026-12-19T21:42:21Z",
     "checks": 9
   }
 ]
