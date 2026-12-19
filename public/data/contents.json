@@ -1,10 +1,28 @@
 [
   {
-    "date": "2026-12-19T12:00:00Z",
+    "date": "2026-12-20T12:00:00Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
     "videoId": "R8hIuNmIxkI",
     "thumbnail": "https://i.ytimg.com/vi/R8hIuNmIxkI/maxresdefault.jpg?v=6b2001d3",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-20T10:00:00Z",
+    "type": "live",
+    "title": "【マイクラ】ハードコア",
+    "videoId": "Sc05rl5t-3k",
+    "thumbnail": "https://i.ytimg.com/vi/Sc05rl5t-3k/maxresdefault.jpg?v=6b269296",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-20T08:30:00Z",
+    "type": "live",
+    "title": "【Youtuberガチャ】レイド戦？？",
+    "videoId": "LD_fDY7jEWY",
+    "thumbnail": "https://i.ytimg.com/vi/LD_fDY7jEWY/maxresdefault.jpg?v=6b2692c1",
     "durationSec": 0,
     "status": "upcoming"
   },
@@ -14,7 +32,7 @@
     "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
     "videoId": "OMYDWMynUWM",
     "thumbnail": "https://i.ytimg.com/vi/OMYDWMynUWM/maxresdefault.jpg?v=6b200189",
-    "durationSec": 0
+    "durationSec": 14875
   },
   {
     "date": "2026-12-19T09:30:35Z",
