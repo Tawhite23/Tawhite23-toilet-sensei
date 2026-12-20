@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-21T12:00:00Z",
+    "type": "live",
+    "title": "【Youtuberガチャ】レイド戦？？",
+    "videoId": "LD_fDY7jEWY",
+    "thumbnail": "https://i.ytimg.com/vi/LD_fDY7jEWY/maxresdefault.jpg?v=6b2692c1",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
     "date": "2026-12-20T12:00:00Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
@@ -18,13 +27,12 @@
     "status": "upcoming"
   },
   {
-    "date": "2026-12-20T08:30:00Z",
-    "type": "live",
-    "title": "【Youtuberガチャ】レイド戦？？",
-    "videoId": "LD_fDY7jEWY",
-    "thumbnail": "https://i.ytimg.com/vi/LD_fDY7jEWY/maxresdefault.jpg?v=6b2692c1",
-    "durationSec": 0,
-    "status": "upcoming"
+    "date": "2026-12-20T02:00:23Z",
+    "type": "video",
+    "title": "ひとりでやらせろと叫んだ先生が急に謝った理由 #高評価の舞 #おトイレ先生 #shorts",
+    "videoId": "mBkqJ7LJjzo",
+    "thumbnail": "https://i.ytimg.com/vi/mBkqJ7LJjzo/maxresdefault.jpg",
+    "durationSec": 23
   },
   {
     "date": "2026-12-19T10:14:16Z",
