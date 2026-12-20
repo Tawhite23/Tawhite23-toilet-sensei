@@ -1,13 +1,5 @@
 [
   {
-    "videoId": "zb7S0iYwHRQ",
-    "title": "反省",
-    "date": "2026-10-17T00:58:07Z",
-    "durationSec": 8653,
-    "at": "2026-11-20T00:52:36Z",
-    "checks": 7
-  },
-  {
     "videoId": "TW5t9YIGaOQ",
     "title": "【マイクラ】雑談しながら普通にハードコア",
     "date": "2026-09-16T12:08:32Z",
@@ -736,22 +728,6 @@
     "checks": 9
   },
   {
-    "videoId": "V59uuD4gM7U",
-    "title": "【マイクラ】ハードコア",
-    "date": "2026-12-10T12:56:57Z",
-    "durationSec": 6937,
-    "at": "2026-12-16T08:48:49Z",
-    "checks": 4
-  },
-  {
-    "videoId": "XaYJeskQuEQ",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-10T11:17:41Z",
-    "durationSec": 5159,
-    "at": "2026-12-16T08:48:54Z",
-    "checks": 4
-  },
-  {
     "videoId": "qowbEtP6aTM",
     "title": "【マイクラ】新企画？？",
     "date": "2026-11-28T12:38:48Z",
@@ -808,22 +784,6 @@
     "checks": 5
   },
   {
-    "videoId": "VeEKLIQxYHk",
-    "title": "【マイクラ】ハードコア",
-    "date": "2026-12-15T12:22:33Z",
-    "durationSec": 7765,
-    "at": "2026-12-17T22:26:06Z",
-    "checks": 3
-  },
-  {
-    "videoId": "PlmB2Imlo04",
-    "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
-    "date": "2026-12-14T11:38:17Z",
-    "durationSec": 8663,
-    "at": "2026-12-17T22:26:12Z",
-    "checks": 3
-  },
-  {
     "videoId": "6uxOjpRER_I",
     "title": "おトイレカート8デラックス",
     "date": "2026-12-12T12:08:35Z",
@@ -848,22 +808,6 @@
     "checks": 6
   },
   {
-    "videoId": "SYcNsQ06fTA",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-17T12:19:36Z",
-    "durationSec": 6016,
-    "at": "2026-12-18T22:23:25Z",
-    "checks": 2
-  },
-  {
-    "videoId": "u3G0wvE72fE",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-17T12:17:56Z",
-    "durationSec": 27,
-    "at": "2026-12-18T22:23:31Z",
-    "checks": 2
-  },
-  {
     "videoId": "7abU7pqvZnk",
     "title": "旧居最終回",
     "date": "2026-11-14T07:14:17Z",
@@ -886,14 +830,6 @@
     "durationSec": 23113,
     "at": "2026-12-18T22:23:48Z",
     "checks": 9
-  },
-  {
-    "videoId": "OMYDWMynUWM",
-    "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
-    "date": "2026-12-19T10:14:16Z",
-    "durationSec": 14881,
-    "at": "2026-12-19T21:39:42Z",
-    "checks": 1
   },
   {
     "videoId": "lHqrSvEgC88",
@@ -958,5 +894,77 @@
     "durationSec": 5794,
     "at": "2026-12-19T21:42:21Z",
     "checks": 9
+  },
+  {
+    "videoId": "R8hIuNmIxkI",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-20T12:02:45Z",
+    "durationSec": 5853,
+    "at": "2026-12-20T21:54:09Z",
+    "checks": 1
+  },
+  {
+    "videoId": "OMYDWMynUWM",
+    "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
+    "date": "2026-12-19T10:14:16Z",
+    "durationSec": 14881,
+    "at": "2026-12-20T21:54:14Z",
+    "checks": 2
+  },
+  {
+    "videoId": "SYcNsQ06fTA",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-17T12:19:36Z",
+    "durationSec": 6016,
+    "at": "2026-12-20T21:54:20Z",
+    "checks": 3
+  },
+  {
+    "videoId": "u3G0wvE72fE",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-17T12:17:56Z",
+    "durationSec": 27,
+    "at": "2026-12-20T21:54:25Z",
+    "checks": 3
+  },
+  {
+    "videoId": "VeEKLIQxYHk",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-12-15T12:22:33Z",
+    "durationSec": 7765,
+    "at": "2026-12-20T21:54:31Z",
+    "checks": 4
+  },
+  {
+    "videoId": "PlmB2Imlo04",
+    "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
+    "date": "2026-12-14T11:38:17Z",
+    "durationSec": 8663,
+    "at": "2026-12-20T21:54:36Z",
+    "checks": 4
+  },
+  {
+    "videoId": "V59uuD4gM7U",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-12-10T12:56:57Z",
+    "durationSec": 6937,
+    "at": "2026-12-20T21:54:42Z",
+    "checks": 5
+  },
+  {
+    "videoId": "XaYJeskQuEQ",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-10T11:17:41Z",
+    "durationSec": 5159,
+    "at": "2026-12-20T21:54:47Z",
+    "checks": 5
+  },
+  {
+    "videoId": "zb7S0iYwHRQ",
+    "title": "反省",
+    "date": "2026-10-17T00:58:07Z",
+    "durationSec": 8653,
+    "at": "2026-12-20T21:54:53Z",
+    "checks": 8
   }
 ]
