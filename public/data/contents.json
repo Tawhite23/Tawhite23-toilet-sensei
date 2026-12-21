@@ -1,21 +1,29 @@
 [
   {
-    "date": "2026-12-22T12:00:00Z",
+    "date": "2026-12-24T12:00:00Z",
     "type": "live",
-    "title": "【Youtuberガチャ】レイド戦？？",
-    "videoId": "LD_fDY7jEWY",
-    "thumbnail": "https://i.ytimg.com/vi/LD_fDY7jEWY/maxresdefault.jpg?v=6b2692c1",
+    "title": "おトイレカート8デラックス",
+    "videoId": "06-0a8ziG18",
+    "thumbnail": "https://i.ytimg.com/vi/06-0a8ziG18/maxresdefault.jpg?v=6b28fd87",
     "durationSec": 0,
     "status": "upcoming"
   },
   {
-    "date": "2026-12-21T12:00:00Z",
+    "date": "2026-12-22T12:00:00Z",
     "type": "live",
     "title": "【マイクラ】ハードコア",
     "videoId": "Sc05rl5t-3k",
     "thumbnail": "https://i.ytimg.com/vi/Sc05rl5t-3k/maxresdefault.jpg?v=6b269296",
     "durationSec": 0,
     "status": "upcoming"
+  },
+  {
+    "date": "2026-12-21T09:00:18Z",
+    "type": "video",
+    "title": "きのこ派かたけのこ派かこだわりが消えた理由 #高評価の舞 #おトイレ先生 #shorts",
+    "videoId": "yvMSavM76jY",
+    "thumbnail": "https://i.ytimg.com/vi/yvMSavM76jY/maxresdefault.jpg",
+    "durationSec": 27
   },
   {
     "date": "2026-12-21T02:00:20Z",
