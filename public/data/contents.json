@@ -18,12 +18,20 @@
     "status": "upcoming"
   },
   {
+    "date": "2026-12-21T02:00:20Z",
+    "type": "video",
+    "title": "アーチェリーで先生が風に説教を始めた理由 #高評価の舞 #おトイレ先生 #shorts",
+    "videoId": "44gr9l4s71k",
+    "thumbnail": "https://i.ytimg.com/vi/44gr9l4s71k/maxresdefault.jpg",
+    "durationSec": 32
+  },
+  {
     "date": "2026-12-20T12:02:45Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
     "videoId": "R8hIuNmIxkI",
-    "thumbnail": "https://i.ytimg.com/vi/R8hIuNmIxkI/maxresdefault.jpg?v=6b2001d3",
-    "durationSec": 5853
+    "thumbnail": "https://i.ytimg.com/vi/R8hIuNmIxkI/maxresdefault.jpg",
+    "durationSec": 5839
   },
   {
     "date": "2026-12-20T11:00:03Z",
