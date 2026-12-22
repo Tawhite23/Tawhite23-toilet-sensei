@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-27T12:15:00Z",
+    "type": "live",
+    "title": "おトイレカート8デラックス",
+    "videoId": "eu-katJAQ3w",
+    "thumbnail": "https://i.ytimg.com/vi/eu-katJAQ3w/maxresdefault.jpg?v=6b2a8699",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-26T12:00:00Z",
+    "type": "live",
+    "title": "【マイクラ】ハードコア",
+    "videoId": "SzNv-g6H2q0",
+    "thumbnail": "https://i.ytimg.com/vi/SzNv-g6H2q0/maxresdefault.jpg?v=6b2a82d4",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-26T10:30:00Z",
+    "type": "live",
+    "title": "【壺おじ】視聴者が作った壺おじをやる",
+    "videoId": "tdSf9hRZ0pc",
+    "thumbnail": "https://i.ytimg.com/vi/tdSf9hRZ0pc/maxresdefault.jpg?v=6b2a873d",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
     "date": "2026-12-24T12:00:00Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
@@ -14,7 +41,7 @@
     "title": "【マイクラ】ハードコア",
     "videoId": "Sc05rl5t-3k",
     "thumbnail": "https://i.ytimg.com/vi/Sc05rl5t-3k/maxresdefault.jpg?v=6b269296",
-    "durationSec": 0
+    "durationSec": 6884
   },
   {
     "date": "2026-12-21T09:00:18Z",
@@ -1070,7 +1097,7 @@
     "title": "旧居最後のレース",
     "videoId": "FLUgxVF0sdQ",
     "thumbnail": "https://i.ytimg.com/vi/FLUgxVF0sdQ/maxresdefault.jpg",
-    "durationSec": 6281
+    "durationSec": 6282
   },
   {
     "date": "2026-11-06T09:00:37Z",
