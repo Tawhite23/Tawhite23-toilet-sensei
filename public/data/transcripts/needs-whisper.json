@@ -1,37 +1,5 @@
 [
   {
-    "videoId": "TW5t9YIGaOQ",
-    "title": "【マイクラ】雑談しながら普通にハードコア",
-    "date": "2026-09-16T12:08:32Z",
-    "durationSec": 9680,
-    "at": "2026-11-21T00:10:45Z",
-    "checks": 8
-  },
-  {
-    "videoId": "pZIk3ROGWVM",
-    "title": "#ポケモンsv 第1回ポケモンシール人生縛り",
-    "date": "2026-09-16T10:15:37Z",
-    "durationSec": 6595,
-    "at": "2026-11-21T00:10:51Z",
-    "checks": 8
-  },
-  {
-    "videoId": "Yw81p9jBGHE",
-    "title": "雑談する",
-    "date": "2026-09-18T12:00:54Z",
-    "durationSec": 6903,
-    "at": "2026-11-21T23:35:10Z",
-    "checks": 8
-  },
-  {
-    "videoId": "ZsQ_WBahH0s",
-    "title": "第2回被弾の度に嫁にシバかれる #マリオカート8dx",
-    "date": "2026-09-17T12:07:07Z",
-    "durationSec": 8820,
-    "at": "2026-11-21T23:35:15Z",
-    "checks": 8
-  },
-  {
     "videoId": "gbbcyqbTFac",
     "title": "#マリオカート8dx 普通に150CCやる",
     "date": "2026-10-18T12:17:13Z",
@@ -656,14 +624,6 @@
     "checks": 6
   },
   {
-    "videoId": "pGP5lCMGNhU",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-03T12:33:21Z",
-    "durationSec": 6385,
-    "at": "2026-12-13T07:43:46Z",
-    "checks": 5
-  },
-  {
     "videoId": "srQ-ykH7DEo",
     "title": "#マイクラ参加型 ハードコアチャレンジLv8",
     "date": "2026-09-09T12:16:12Z",
@@ -784,22 +744,6 @@
     "checks": 5
   },
   {
-    "videoId": "6uxOjpRER_I",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-12T12:08:35Z",
-    "durationSec": 6964,
-    "at": "2026-12-17T22:26:18Z",
-    "checks": 4
-  },
-  {
-    "videoId": "h823luD6sHc",
-    "title": "【マイクラ】ハードコア",
-    "date": "2026-12-12T10:19:58Z",
-    "durationSec": 6134,
-    "at": "2026-12-17T22:26:24Z",
-    "checks": 4
-  },
-  {
     "videoId": "rko0a8d0JuU",
     "title": "【APEX】雑談ランク",
     "date": "2026-11-29T12:05:08Z",
@@ -896,22 +840,6 @@
     "checks": 9
   },
   {
-    "videoId": "R8hIuNmIxkI",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-20T12:02:45Z",
-    "durationSec": 5853,
-    "at": "2026-12-20T21:54:09Z",
-    "checks": 1
-  },
-  {
-    "videoId": "OMYDWMynUWM",
-    "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
-    "date": "2026-12-19T10:14:16Z",
-    "durationSec": 14881,
-    "at": "2026-12-20T21:54:14Z",
-    "checks": 2
-  },
-  {
     "videoId": "SYcNsQ06fTA",
     "title": "おトイレカート8デラックス",
     "date": "2026-12-17T12:19:36Z",
@@ -966,5 +894,77 @@
     "durationSec": 8653,
     "at": "2026-12-20T21:54:53Z",
     "checks": 8
+  },
+  {
+    "videoId": "R8hIuNmIxkI",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-20T12:02:45Z",
+    "durationSec": 5839,
+    "at": "2026-12-22T01:23:43Z",
+    "checks": 2
+  },
+  {
+    "videoId": "OMYDWMynUWM",
+    "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
+    "date": "2026-12-19T10:14:16Z",
+    "durationSec": 14881,
+    "at": "2026-12-22T01:23:48Z",
+    "checks": 3
+  },
+  {
+    "videoId": "6uxOjpRER_I",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-12T12:08:35Z",
+    "durationSec": 6964,
+    "at": "2026-12-22T01:23:53Z",
+    "checks": 5
+  },
+  {
+    "videoId": "h823luD6sHc",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-12-12T10:19:58Z",
+    "durationSec": 6134,
+    "at": "2026-12-22T01:23:59Z",
+    "checks": 5
+  },
+  {
+    "videoId": "pGP5lCMGNhU",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-03T12:33:21Z",
+    "durationSec": 6385,
+    "at": "2026-12-22T01:24:04Z",
+    "checks": 6
+  },
+  {
+    "videoId": "Yw81p9jBGHE",
+    "title": "雑談する",
+    "date": "2026-09-18T12:00:54Z",
+    "durationSec": 6903,
+    "at": "2026-12-22T01:24:09Z",
+    "checks": 9
+  },
+  {
+    "videoId": "ZsQ_WBahH0s",
+    "title": "第2回被弾の度に嫁にシバかれる #マリオカート8dx",
+    "date": "2026-09-17T12:07:07Z",
+    "durationSec": 8820,
+    "at": "2026-12-22T01:24:15Z",
+    "checks": 9
+  },
+  {
+    "videoId": "TW5t9YIGaOQ",
+    "title": "【マイクラ】雑談しながら普通にハードコア",
+    "date": "2026-09-16T12:08:32Z",
+    "durationSec": 9680,
+    "at": "2026-12-22T01:24:20Z",
+    "checks": 9
+  },
+  {
+    "videoId": "pZIk3ROGWVM",
+    "title": "#ポケモンsv 第1回ポケモンシール人生縛り",
+    "date": "2026-09-16T10:15:37Z",
+    "durationSec": 6595,
+    "at": "2026-12-22T01:24:26Z",
+    "checks": 9
   }
 ]
