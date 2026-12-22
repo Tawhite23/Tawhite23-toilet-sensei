@@ -632,22 +632,6 @@
     "checks": 9
   },
   {
-    "videoId": "VOO_c1LKxhY",
-    "title": "【マイクラ】新企画？？",
-    "date": "2026-12-05T12:08:30Z",
-    "durationSec": 7572,
-    "at": "2026-12-14T08:13:42Z",
-    "checks": 5
-  },
-  {
-    "videoId": "7gsWTzS0Nk8",
-    "title": "【GTA5】人は殴る",
-    "date": "2026-12-05T10:10:31Z",
-    "durationSec": 5946,
-    "at": "2026-12-14T08:13:48Z",
-    "checks": 5
-  },
-  {
     "videoId": "7gwMnfxNkG4",
     "title": "【マイクラ】ハードコア",
     "date": "2026-11-24T13:21:01Z",
@@ -840,22 +824,6 @@
     "checks": 9
   },
   {
-    "videoId": "SYcNsQ06fTA",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-17T12:19:36Z",
-    "durationSec": 6016,
-    "at": "2026-12-20T21:54:20Z",
-    "checks": 3
-  },
-  {
-    "videoId": "u3G0wvE72fE",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-17T12:17:56Z",
-    "durationSec": 27,
-    "at": "2026-12-20T21:54:25Z",
-    "checks": 3
-  },
-  {
     "videoId": "VeEKLIQxYHk",
     "title": "【マイクラ】ハードコア",
     "date": "2026-12-15T12:22:33Z",
@@ -966,5 +934,45 @@
     "durationSec": 6595,
     "at": "2026-12-22T01:24:26Z",
     "checks": 9
+  },
+  {
+    "videoId": "Sc05rl5t-3k",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-12-22T12:21:18Z",
+    "durationSec": 6884,
+    "at": "2026-12-22T23:30:43Z",
+    "checks": 1
+  },
+  {
+    "videoId": "SYcNsQ06fTA",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-17T12:19:36Z",
+    "durationSec": 6016,
+    "at": "2026-12-22T23:30:49Z",
+    "checks": 4
+  },
+  {
+    "videoId": "u3G0wvE72fE",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-17T12:17:56Z",
+    "durationSec": 27,
+    "at": "2026-12-22T23:30:55Z",
+    "checks": 4
+  },
+  {
+    "videoId": "VOO_c1LKxhY",
+    "title": "【マイクラ】新企画？？",
+    "date": "2026-12-05T12:08:30Z",
+    "durationSec": 7572,
+    "at": "2026-12-22T23:31:01Z",
+    "checks": 6
+  },
+  {
+    "videoId": "7gsWTzS0Nk8",
+    "title": "【GTA5】人は殴る",
+    "date": "2026-12-05T10:10:31Z",
+    "durationSec": 5946,
+    "at": "2026-12-22T23:31:07Z",
+    "checks": 6
   }
 ]
