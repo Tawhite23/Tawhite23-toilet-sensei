@@ -1,21 +1,5 @@
 [
   {
-    "videoId": "gbbcyqbTFac",
-    "title": "#マリオカート8dx 普通に150CCやる",
-    "date": "2026-10-18T12:17:13Z",
-    "durationSec": 9406,
-    "at": "2026-11-22T23:48:36Z",
-    "checks": 7
-  },
-  {
-    "videoId": "EW_NAR3mek8",
-    "title": "【マイクラ】今後の話しながらちょっとハードコア",
-    "date": "2026-10-18T11:05:29Z",
-    "durationSec": 4195,
-    "at": "2026-11-22T23:48:42Z",
-    "checks": 7
-  },
-  {
     "videoId": "o6ALVFpohV4",
     "title": "【レゴブロック参加型】第1回お前ら信じてる",
     "date": "2026-09-21T11:12:30Z",
@@ -760,43 +744,11 @@
     "checks": 9
   },
   {
-    "videoId": "lHqrSvEgC88",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-13T12:15:09Z",
-    "durationSec": 10114,
-    "at": "2026-12-19T21:40:04Z",
-    "checks": 4
-  },
-  {
-    "videoId": "tC4dhlJCoCY",
-    "title": "【Youtuberガチャ】全部俺！？？",
-    "date": "2026-12-13T10:23:13Z",
-    "durationSec": 6551,
-    "at": "2026-12-19T21:40:25Z",
-    "checks": 4
-  },
-  {
     "videoId": "M96dOUEIt6g",
     "title": "【Youtuberガチャ】全部俺！？？",
     "date": "2026-12-13T10:18:09Z",
     "durationSec": 200,
     "at": "2026-12-19T21:40:40Z",
-    "checks": 4
-  },
-  {
-    "videoId": "NkFBj73QcOA",
-    "title": "【APEX】おトイレPEX",
-    "date": "2026-12-13T08:06:30Z",
-    "durationSec": 5278,
-    "at": "2026-12-19T21:41:01Z",
-    "checks": 4
-  },
-  {
-    "videoId": "PlwdpI2_ha0",
-    "title": "おトイレアーチェリー部",
-    "date": "2026-12-13T06:18:34Z",
-    "durationSec": 5830,
-    "at": "2026-12-19T21:41:19Z",
     "checks": 4
   },
   {
@@ -864,14 +816,6 @@
     "checks": 8
   },
   {
-    "videoId": "R8hIuNmIxkI",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-20T12:02:45Z",
-    "durationSec": 5839,
-    "at": "2026-12-22T01:23:43Z",
-    "checks": 2
-  },
-  {
     "videoId": "OMYDWMynUWM",
     "title": "【Youtuberガチャ】おトイレ先生カードゲーム",
     "date": "2026-12-19T10:14:16Z",
@@ -936,14 +880,6 @@
     "checks": 9
   },
   {
-    "videoId": "Sc05rl5t-3k",
-    "title": "【マイクラ】ハードコア",
-    "date": "2026-12-22T12:21:18Z",
-    "durationSec": 6884,
-    "at": "2026-12-22T23:30:43Z",
-    "checks": 1
-  },
-  {
     "videoId": "SYcNsQ06fTA",
     "title": "おトイレカート8デラックス",
     "date": "2026-12-17T12:19:36Z",
@@ -974,5 +910,69 @@
     "durationSec": 5946,
     "at": "2026-12-22T23:31:07Z",
     "checks": 6
+  },
+  {
+    "videoId": "Sc05rl5t-3k",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-12-22T12:21:18Z",
+    "durationSec": 6882,
+    "at": "2026-12-23T23:28:42Z",
+    "checks": 2
+  },
+  {
+    "videoId": "R8hIuNmIxkI",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-20T12:02:45Z",
+    "durationSec": 5839,
+    "at": "2026-12-23T23:29:02Z",
+    "checks": 3
+  },
+  {
+    "videoId": "lHqrSvEgC88",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-13T12:15:09Z",
+    "durationSec": 10114,
+    "at": "2026-12-23T23:29:24Z",
+    "checks": 5
+  },
+  {
+    "videoId": "tC4dhlJCoCY",
+    "title": "【Youtuberガチャ】全部俺！？？",
+    "date": "2026-12-13T10:23:13Z",
+    "durationSec": 6551,
+    "at": "2026-12-23T23:29:48Z",
+    "checks": 5
+  },
+  {
+    "videoId": "NkFBj73QcOA",
+    "title": "【APEX】おトイレPEX",
+    "date": "2026-12-13T08:06:30Z",
+    "durationSec": 5278,
+    "at": "2026-12-23T23:30:10Z",
+    "checks": 5
+  },
+  {
+    "videoId": "PlwdpI2_ha0",
+    "title": "おトイレアーチェリー部",
+    "date": "2026-12-13T06:18:34Z",
+    "durationSec": 5830,
+    "at": "2026-12-23T23:30:29Z",
+    "checks": 5
+  },
+  {
+    "videoId": "gbbcyqbTFac",
+    "title": "#マリオカート8dx 普通に150CCやる",
+    "date": "2026-10-18T12:17:13Z",
+    "durationSec": 9406,
+    "at": "2026-12-23T23:30:49Z",
+    "checks": 8
+  },
+  {
+    "videoId": "EW_NAR3mek8",
+    "title": "【マイクラ】今後の話しながらちょっとハードコア",
+    "date": "2026-10-18T11:05:29Z",
+    "durationSec": 4195,
+    "at": "2026-12-23T23:31:10Z",
+    "checks": 8
   }
 ]
