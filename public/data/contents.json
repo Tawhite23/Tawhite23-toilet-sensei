@@ -1,5 +1,23 @@
 [
   {
+    "date": "2027-01-03T06:30:00Z",
+    "type": "live",
+    "title": "年始特別企画全コース耐久",
+    "videoId": "dvjsE3_9SGI",
+    "thumbnail": "https://i.ytimg.com/vi/dvjsE3_9SGI/maxresdefault.jpg?v=6b2c046c",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-31T03:00:00Z",
+    "type": "live",
+    "title": "【マイクラ】年越し企画ダイヤ2027個集めるまで終われません",
+    "videoId": "8oQGnkjRzCo",
+    "thumbnail": "https://i.ytimg.com/vi/8oQGnkjRzCo/maxresdefault.jpg?v=6b2c03b8",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
     "date": "2026-12-27T12:15:00Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
@@ -23,6 +41,15 @@
     "title": "【壺おじ】視聴者が作った壺おじをやる",
     "videoId": "tdSf9hRZ0pc",
     "thumbnail": "https://i.ytimg.com/vi/tdSf9hRZ0pc/maxresdefault.jpg?v=6b2a873d",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-26T09:00:00Z",
+    "type": "live",
+    "title": "クリスマスパーティ参加型",
+    "videoId": "0ZIzUnzSDGE",
+    "thumbnail": "https://i.ytimg.com/vi/0ZIzUnzSDGE/maxresdefault.jpg?v=6b2c033d",
     "durationSec": 0,
     "status": "upcoming"
   },
