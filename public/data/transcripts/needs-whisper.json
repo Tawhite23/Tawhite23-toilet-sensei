@@ -1,45 +1,5 @@
 [
   {
-    "videoId": "PBgvDPWURoY",
-    "title": "【マイクラ】ハードコア",
-    "date": "2026-10-20T11:41:34Z",
-    "durationSec": 10004,
-    "at": "2026-11-25T03:00:07Z",
-    "checks": 7
-  },
-  {
-    "videoId": "I1R34VPAv7A",
-    "title": "#原神 完全初見プレイ➈",
-    "date": "2026-06-24T12:48:05Z",
-    "durationSec": 7725,
-    "at": "2026-11-25T03:03:43Z",
-    "checks": 9
-  },
-  {
-    "videoId": "FuDjhRUw0ug",
-    "title": "#マイクラ参加型 第13回サバイバル鬼ごっこシーズン3",
-    "date": "2026-05-23T11:01:21Z",
-    "durationSec": 9582,
-    "at": "2026-11-25T03:07:09Z",
-    "checks": 9
-  },
-  {
-    "videoId": "noOrRU6_h3I",
-    "title": "#ポケモンsv 完全初見縛りプレイ③ ルールは概要欄",
-    "date": "2026-04-21T09:09:33Z",
-    "durationSec": 96,
-    "at": "2026-11-25T03:10:39Z",
-    "checks": 9
-  },
-  {
-    "videoId": "4VMUTyOi_p8",
-    "title": "#マイクラ 雑談しながら1000days 59～65day",
-    "date": "2026-04-21T09:09:08Z",
-    "durationSec": 123,
-    "at": "2026-11-25T03:14:07Z",
-    "checks": 9
-  },
-  {
     "videoId": "1hsktKAbn08",
     "title": "#マリオカート8dx 普通に150CCやる",
     "date": "2026-10-23T12:31:50Z",
@@ -624,30 +584,6 @@
     "checks": 8
   },
   {
-    "videoId": "vVwdqpe2kkY",
-    "title": "おトイレカート8デラックス",
-    "date": "2026-12-07T12:22:41Z",
-    "durationSec": 5899,
-    "at": "2026-12-17T00:33:44Z",
-    "checks": 5
-  },
-  {
-    "videoId": "KAuB8-zpCng",
-    "title": "おトイレスポーツリゾート",
-    "date": "2026-12-07T11:18:09Z",
-    "durationSec": 3336,
-    "at": "2026-12-17T00:33:50Z",
-    "checks": 5
-  },
-  {
-    "videoId": "fhY_LeljC44",
-    "title": "【Youtuberガチャ】俺出るまでやるかも",
-    "date": "2026-12-06T04:16:50Z",
-    "durationSec": 14245,
-    "at": "2026-12-17T00:33:55Z",
-    "checks": 5
-  },
-  {
     "videoId": "rko0a8d0JuU",
     "title": "【APEX】雑談ランク",
     "date": "2026-11-29T12:05:08Z",
@@ -824,14 +760,6 @@
     "checks": 6
   },
   {
-    "videoId": "Sc05rl5t-3k",
-    "title": "【マイクラ】ハードコア",
-    "date": "2026-12-22T12:21:18Z",
-    "durationSec": 6882,
-    "at": "2026-12-23T23:28:42Z",
-    "checks": 2
-  },
-  {
     "videoId": "R8hIuNmIxkI",
     "title": "おトイレカート8デラックス",
     "date": "2026-12-20T12:02:45Z",
@@ -974,5 +902,77 @@
     "durationSec": 40182,
     "at": "2026-12-24T23:14:10Z",
     "checks": 9
+  },
+  {
+    "videoId": "Sc05rl5t-3k",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-12-22T12:21:18Z",
+    "durationSec": 6882,
+    "at": "2026-12-25T23:11:26Z",
+    "checks": 3
+  },
+  {
+    "videoId": "vVwdqpe2kkY",
+    "title": "おトイレカート8デラックス",
+    "date": "2026-12-07T12:22:41Z",
+    "durationSec": 5899,
+    "at": "2026-12-25T23:11:32Z",
+    "checks": 6
+  },
+  {
+    "videoId": "KAuB8-zpCng",
+    "title": "おトイレスポーツリゾート",
+    "date": "2026-12-07T11:18:09Z",
+    "durationSec": 3336,
+    "at": "2026-12-25T23:11:37Z",
+    "checks": 6
+  },
+  {
+    "videoId": "fhY_LeljC44",
+    "title": "【Youtuberガチャ】俺出るまでやるかも",
+    "date": "2026-12-06T04:16:50Z",
+    "durationSec": 14245,
+    "at": "2026-12-25T23:11:43Z",
+    "checks": 6
+  },
+  {
+    "videoId": "PBgvDPWURoY",
+    "title": "【マイクラ】ハードコア",
+    "date": "2026-10-20T11:41:34Z",
+    "durationSec": 10004,
+    "at": "2026-12-25T23:11:49Z",
+    "checks": 8
+  },
+  {
+    "videoId": "I1R34VPAv7A",
+    "title": "#原神 完全初見プレイ➈",
+    "date": "2026-06-24T12:48:05Z",
+    "durationSec": 7725,
+    "at": "2026-12-25T23:11:54Z",
+    "checks": 10
+  },
+  {
+    "videoId": "FuDjhRUw0ug",
+    "title": "#マイクラ参加型 第13回サバイバル鬼ごっこシーズン3",
+    "date": "2026-05-23T11:01:21Z",
+    "durationSec": 9582,
+    "at": "2026-12-25T23:12:00Z",
+    "checks": 10
+  },
+  {
+    "videoId": "noOrRU6_h3I",
+    "title": "#ポケモンsv 完全初見縛りプレイ③ ルールは概要欄",
+    "date": "2026-04-21T09:09:33Z",
+    "durationSec": 96,
+    "at": "2026-12-25T23:12:06Z",
+    "checks": 10
+  },
+  {
+    "videoId": "4VMUTyOi_p8",
+    "title": "#マイクラ 雑談しながら1000days 59～65day",
+    "date": "2026-04-21T09:09:08Z",
+    "durationSec": 123,
+    "at": "2026-12-25T23:12:12Z",
+    "checks": 10
   }
 ]
