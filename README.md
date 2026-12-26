@@ -140,7 +140,8 @@ npm run build:wiki      # 手元で生成/確認する場合
 
 > **表示は廃止しました（2026-12-26）。** 名鑑・ランキング・日報・どこリス？の画面はサイトから外し、
 > `listeners.json` と `overlap.json` も削除しました。
-> 以下は、残してある集計スクリプトと Worker の記録です。
+> Worker の `/api/listeners/profiles`、D1 の `listener_ids`、`npm run sync-listeners` も撤去済みです。
+> 以下は、残してある集計スクリプトの記録です（撤去した部分の説明も当時のまま残しています）。
 
 レポートページ（`/report/`）の「名鑑 / ランキング / 日報」タブです。配信アーカイブの公開チャット
 （チャットリプレイ）を集計した `public/data/listeners.json` を読んで表示します。
