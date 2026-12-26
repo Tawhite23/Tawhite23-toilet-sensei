@@ -25,7 +25,7 @@ export const site = {
    *   「おトイレ先生」で検索したときに手掛かりが無かった（ローマ字はURLに含まれるので拾われていた）。
    */
   description:
-    "おトイレ先生（otoiresensei）の非公式ファンサイト。配信アーカイブのセリフ全文検索、配信カレンダー、名言集、活動レポート、プロフィールWIKIをまとめています。",
+    "おトイレ先生（otoiresensei）の非公式ファンサイト。配信アーカイブのセリフ全文検索、配信カレンダー、名言集、ゲーム紹介、プロフィールWIKIをまとめています。",
 
   // 公開データJSONの取得元。
   // GitHub Actions がコミットするリポジトリの raw URL を指定（デプロイを待たず15分毎の live.json が反映される）。
@@ -52,17 +52,6 @@ export const site = {
     x: "https://x.com/CHANGE_ME", // TODO: 本人のXアカウント
     marshmallow:
       "https://marshmallow-qa.com/quv8dzdx4k5rcfv?t=0lJa7j&utm_medium=url_text&utm_source=promotion",
-  },
-
-  /**
-   * リスナー名鑑（レポートページの 名鑑/ランキング/日報）に載りたくない人への案内。
-   * 申請を受けたら、手元PCの非表示リスト（scripts/listeners.local.json の hiddenFile）に
-   * その人の表示名を1行足して `npm run build:listeners` で作り直す。窓口を変えるときはここだけ書き換える。
-   */
-  listenerOptOut: {
-    text: "名鑑に載せてほしくない方は、配信のチャットかマシュマロで「名鑑を非表示にして」とお知らせください。",
-    linkLabel: "マシュマロを開く",
-    url: "https://marshmallow-qa.com/quv8dzdx4k5rcfv?t=0lJa7j&utm_medium=url_text&utm_source=promotion",
   },
 
   // プロフィール内蔵WIKI「これまでの歩み」の**フォールバック**。

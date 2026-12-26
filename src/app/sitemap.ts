@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${base}/`, lastModified: now, changeFrequency: "daily", priority: 1 },
     { url: `${base}/calendar/`, lastModified: now, changeFrequency: "daily", priority: 0.8 },
-    { url: `${base}/report/`, lastModified: now, changeFrequency: "weekly", priority: 0.5 },
+    { url: `${base}/games/`, lastModified: now, changeFrequency: "weekly", priority: 0.5 },
     { url: `${base}/profile/`, lastModified: now, changeFrequency: "weekly", priority: 0.5 },
   ]
 }

@@ -7,6 +7,13 @@
       "**/node_modules/**"
     ],
     "cleanUrls": false,
+    "redirects": [
+      {
+        "source": "/report{,/**}",
+        "destination": "/profile/",
+        "type": 301
+      }
+    ],
     "headers": [
       {
         "source": "/data/live.json",

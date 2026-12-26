@@ -75,6 +75,11 @@ body::after {
     0 10px 28px -18px var(--c-paper-shadow);
 }
 
+/* ダイアログを開いている間は、後ろのページをスクロールさせない */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
 /* アクセシビリティ: フォーカス可視化を全要素で保証 */
 :focus-visible {
   outline: 2px solid var(--c-accent);

@@ -105,10 +105,9 @@ export default function ReportCharts() {
   )
 
   return (
-    // ページの余白とタブは ReportTabs が持つ
+    // プロフィールページの1セクションとして埋め込む。見出しと余白は ProfileScroll が持つ
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-black">活動レポート</h1>
+      <div className="flex flex-wrap items-center gap-3">
         {/* 月別 / 年別の切り替え（全グラフに反映） */}
         <div
           role="group"
@@ -151,9 +150,9 @@ export default function ReportCharts() {
       </div>
 
       <section className={card} aria-label={`${grain === "year" ? "年別" : "月別"}の配信回数・動画本数・配信時間`}>
-        <h2 className="mb-3 text-sm font-bold text-ink-dim">
+        <h3 className="mb-3 text-sm font-bold text-ink-dim">
           {grain === "year" ? "年別" : "月別"}アクティビティ
-        </h2>
+        </h3>
         <div className="h-72">
           <ResponsiveContainer>
             <ComposedChart data={rows}>
@@ -173,7 +172,7 @@ export default function ReportCharts() {
 
       <div className="grid gap-6 md:grid-cols-2">
         <section className={card} aria-label="登録者数の推移">
-          <h2 className="mb-3 text-sm font-bold text-ink-dim">登録者推移</h2>
+          <h3 className="mb-3 text-sm font-bold text-ink-dim">登録者推移</h3>
           <div className="h-56">
             <ResponsiveContainer>
               <AreaChart data={rows}>
@@ -187,7 +186,7 @@ export default function ReportCharts() {
           </div>
         </section>
         <section className={card} aria-label="総再生数の推移">
-          <h2 className="mb-3 text-sm font-bold text-ink-dim">総再生数推移</h2>
+          <h3 className="mb-3 text-sm font-bold text-ink-dim">総再生数推移</h3>
           <div className="h-56">
             <ResponsiveContainer>
               <AreaChart data={rows}>

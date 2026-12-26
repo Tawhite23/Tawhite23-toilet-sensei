@@ -7,7 +7,7 @@ import ThemeToggle from "./ThemeToggle"
 const links = [
   { href: "/", label: "ホーム" },
   { href: "/calendar/", label: "カレンダー" },
-  { href: "/report/", label: "レポート" },
+  { href: "/games/", label: "ゲーム" },
   { href: "/profile/", label: "プロフィール" },
 ]
 // モード切替(ThemeToggle)を差し込む位置(前から何番目の後ろか)。メニューの真ん中に置く。

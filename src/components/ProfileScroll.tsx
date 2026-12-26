@@ -1,9 +1,17 @@
 "use client"
 import { useEffect, useRef } from "react"
+import dynamic from "next/dynamic"
 import Lenis from "lenis"
 import { motion, useScroll, useTransform, type MotionValue } from "framer-motion"
 import { site } from "@/lib/site.config"
 import WikiTimeline from "./WikiTimeline"
+
+// グラフ(recharts)は重いので、プロフィールの初期表示とは分けて読み込む。
+// 後から高さが増えてスクロール位置がずれないよう、先に場所を確保しておく。
+const ReportCharts = dynamic(() => import("./ReportCharts"), {
+  ssr: false,
+  loading: () => <div className="min-h-[52rem]" aria-busy="true" />,
+})
 
 /** スクロール連動セクション(共通): ビューポート進入でフェード+スライドイン */
 function Reveal({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) {
@@ -27,8 +35,9 @@ function Reveal({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 // ============================================================
 const RAIL_SECTIONS = [
   { at: 0.16, label: "▶ ABOUT" },
-  { at: 0.44, label: "▶ これまでの歩み" },
-  { at: 0.74, label: "▶ モデレーター" },
+  { at: 0.3, label: "▶ これまでの歩み" },
+  { at: 0.72, label: "▶ 活動レポート" },
+  { at: 0.95, label: "▶ モデレーター" },
 ]
 
 function PaperBackdrop({ progress }: { progress: MotionValue<number> }) {
@@ -192,6 +201,18 @@ export default function ProfileScroll() {
                 画面中央に対して中央揃えになる。 */}
             <div className="lg:relative lg:left-1/2 lg:w-[min(92vw,1100px)] lg:-translate-x-1/2">
               <WikiTimeline />
+            </div>
+          </section>
+        </Reveal>
+
+        <hr className="tear-line" aria-hidden="true" />
+
+        {/* 活動レポート（旧 /report/）。グラフは本文幅だと詰まるので、年表と同じく少しはみ出させる */}
+        <Reveal delay={0.1}>
+          <section aria-labelledby="report">
+            <h2 id="report" className="mb-4 text-xs font-bold tracking-[0.3em] text-accent">REPORT — 活動レポート</h2>
+            <div className="lg:relative lg:left-1/2 lg:w-[min(92vw,900px)] lg:-translate-x-1/2">
+              <ReportCharts />
             </div>
           </section>
         </Reveal>

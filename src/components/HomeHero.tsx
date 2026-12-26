@@ -157,16 +157,16 @@ export default function HomeHero() {
           </div>
           <SocialLinks />
           <QuoteSearchCard />
-          {/* 常連が自分の出席を見に来る入口（レポートページの名鑑タブ） */}
+          {/* ゲームシリーズの入口 */}
           <Link
-            href="/report/?tab=listeners"
+            href="/games/"
             className="group block w-full max-w-md rounded-2xl border border-base-700 bg-base-800 p-3 text-left transition-colors hover:border-accent"
           >
             <p className="flex items-center gap-1.5 text-xs font-bold group-hover:text-accent">
-              <span aria-hidden="true">📋</span> リスナー名鑑
+              <span aria-hidden="true">🎮</span> ゲームで遊ぶ
             </p>
             <p className="mt-1 text-[11px] leading-relaxed text-ink-dim">
-              配信の出席回数・コメント数・シーズン別ランキング。自分の記録も探せます。
+              「俺しか出ないガチャ」など、おトイレ先生のゲームシリーズ。
             </p>
           </Link>
         </motion.div>
