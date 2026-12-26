@@ -18,22 +18,30 @@
     "status": "upcoming"
   },
   {
+    "date": "2026-12-29T06:30:00Z",
+    "type": "live",
+    "title": "おトイレカート8デラックス",
+    "videoId": "eu-katJAQ3w",
+    "thumbnail": "https://i.ytimg.com/vi/eu-katJAQ3w/maxresdefault.jpg?v=6b2a8699",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
     "date": "2026-12-27T12:30:00Z",
     "type": "live",
-    "title": "【マイクラ】ハードコア",
+    "title": "【マイクラ】もう遅刻しません！！",
     "videoId": "SzNv-g6H2q0",
     "thumbnail": "https://i.ytimg.com/vi/SzNv-g6H2q0/maxresdefault.jpg?v=6b2a82d4",
     "durationSec": 0,
     "status": "upcoming"
   },
   {
-    "date": "2026-12-26T12:00:00Z",
+    "date": "2026-12-26T13:44:03Z",
     "type": "live",
     "title": "おトイレカート8デラックス",
     "videoId": "06-0a8ziG18",
     "thumbnail": "https://i.ytimg.com/vi/06-0a8ziG18/maxresdefault.jpg?v=6b28fd87",
-    "durationSec": 0,
-    "status": "upcoming"
+    "durationSec": 6006
   },
   {
     "date": "2026-12-26T09:27:43Z",
