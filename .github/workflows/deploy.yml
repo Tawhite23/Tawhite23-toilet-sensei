@@ -16,7 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20, cache: npm }
+        # firebase-tools 16 以降は Node 22 以上が必須（20 だと最後の配信で落ちる）
+        with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm run build
         env:
@@ -27,6 +28,6 @@ jobs:
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_OTOIRESENSEI_PJ }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           channelId: live
           projectId: ${{ vars.NEXT_PUBLIC_FB_PROJECT_ID }}
