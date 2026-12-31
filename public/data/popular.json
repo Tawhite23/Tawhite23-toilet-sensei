@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T02:45:12.688Z",
-  "segmentCount": 797055,
+  "generatedAt": "2026-12-31T02:57:30.489Z",
+  "segmentCount": 797494,
   "items": [
     {
       "text": "じゃねえんだよ",
@@ -51,8 +51,8 @@
       "text": "やらかした",
       "query": "やらかした",
       "group": "口ぐせ",
-      "count": 859,
-      "videoCount": 310,
+      "count": 862,
+      "videoCount": 311,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 6794.88
