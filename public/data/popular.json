@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T04:54:11.146Z",
-  "segmentCount": 803330,
+  "generatedAt": "2026-12-31T06:03:38.055Z",
+  "segmentCount": 806544,
   "items": [
     {
       "text": "じゃねえんだよ",
       "query": "じゃねえんだよ",
       "group": "口ぐせ",
-      "count": 2745,
-      "videoCount": 431,
+      "count": 2763,
+      "videoCount": 432,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 3578.24
@@ -29,8 +29,8 @@
       "text": "ふざけんな",
       "query": "ふざけんな",
       "group": "口ぐせ",
-      "count": 732,
-      "videoCount": 314,
+      "count": 737,
+      "videoCount": 315,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 288.68
@@ -40,8 +40,8 @@
       "text": "舐めてんだろ",
       "query": "舐めてんだろ",
       "group": "口ぐせ",
-      "count": 246,
-      "videoCount": 148,
+      "count": 247,
+      "videoCount": 149,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 6009.24
@@ -51,8 +51,8 @@
       "text": "やらかした",
       "query": "やらかした",
       "group": "口ぐせ",
-      "count": 865,
-      "videoCount": 313,
+      "count": 868,
+      "videoCount": 314,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 6794.88
@@ -62,8 +62,8 @@
       "text": "うるせえ",
       "query": "うるせえ",
       "group": "口ぐせ",
-      "count": 891,
-      "videoCount": 288,
+      "count": 893,
+      "videoCount": 289,
       "sample": {
         "videoId": "-6gN1Vo6coA",
         "start": 13583.36
@@ -73,8 +73,8 @@
       "text": "イケメン",
       "query": "イケメン",
       "group": "先生らしさ",
-      "count": 1176,
-      "videoCount": 265,
+      "count": 1195,
+      "videoCount": 266,
       "sample": {
         "videoId": "-HN9ecFJd6U",
         "start": 4698.52
@@ -84,8 +84,8 @@
       "text": "高身長",
       "query": "高身長",
       "group": "先生らしさ",
-      "count": 34,
-      "videoCount": 28,
+      "count": 38,
+      "videoCount": 29,
       "sample": {
         "videoId": "0B_G6oVKFJA",
         "start": 5573.68
@@ -139,8 +139,8 @@
       "text": "嫁",
       "query": "嫁が",
       "group": "よく話すこと",
-      "count": 1188,
-      "videoCount": 263,
+      "count": 1191,
+      "videoCount": 264,
       "sample": {
         "videoId": "-HN9ecFJd6U",
         "start": 2414.2
@@ -172,8 +172,8 @@
       "text": "お腹空いた",
       "query": "お腹空いた",
       "group": "よく話すこと",
-      "count": 273,
-      "videoCount": 135,
+      "count": 274,
+      "videoCount": 136,
       "sample": {
         "videoId": "-KlRv16gKJE",
         "start": 1964.8
@@ -205,8 +205,8 @@
       "text": "ハードコア",
       "query": "ハードコア",
       "group": "よく話すこと",
-      "count": 2330,
-      "videoCount": 264,
+      "count": 2337,
+      "videoCount": 265,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 1735.72
@@ -216,8 +216,8 @@
       "text": "ニョッキ",
       "query": "ニョッキ",
       "group": "よく話すこと",
-      "count": 1663,
-      "videoCount": 154,
+      "count": 1665,
+      "videoCount": 155,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 1345.48
