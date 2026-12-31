@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T06:03:38.055Z",
-  "segmentCount": 806544,
+  "generatedAt": "2026-12-31T07:17:59.705Z",
+  "segmentCount": 809632,
   "items": [
     {
       "text": "じゃねえんだよ",
       "query": "じゃねえんだよ",
       "group": "口ぐせ",
-      "count": 2763,
-      "videoCount": 432,
+      "count": 2764,
+      "videoCount": 433,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 3578.24
@@ -29,8 +29,8 @@
       "text": "ふざけんな",
       "query": "ふざけんな",
       "group": "口ぐせ",
-      "count": 737,
-      "videoCount": 315,
+      "count": 740,
+      "videoCount": 316,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 288.68
@@ -51,8 +51,8 @@
       "text": "やらかした",
       "query": "やらかした",
       "group": "口ぐせ",
-      "count": 868,
-      "videoCount": 314,
+      "count": 870,
+      "videoCount": 315,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 6794.88
@@ -139,8 +139,8 @@
       "text": "嫁",
       "query": "嫁が",
       "group": "よく話すこと",
-      "count": 1191,
-      "videoCount": 264,
+      "count": 1192,
+      "videoCount": 265,
       "sample": {
         "videoId": "-HN9ecFJd6U",
         "start": 2414.2
@@ -150,8 +150,8 @@
       "text": "バイト",
       "query": "バイト",
       "group": "よく話すこと",
-      "count": 1045,
-      "videoCount": 242,
+      "count": 1046,
+      "videoCount": 243,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 6613.08
@@ -194,8 +194,8 @@
       "text": "納豆",
       "query": "納豆",
       "group": "よく話すこと",
-      "count": 182,
-      "videoCount": 69,
+      "count": 183,
+      "videoCount": 70,
       "sample": {
         "videoId": "-KlRv16gKJE",
         "start": 5133.24
