@@ -319,8 +319,8 @@ python scripts/transcribe.py --max 2
 python scripts/transcribe.py --video-id XXXXXXXXXXX
 python scripts/transcribe.py --video-id XXXXXXXXXXX --force
 
-# Whisperのモデル・長さ上限を変える（既定: small / 4時間超はスキップ）
-python scripts/transcribe.py --video-id XXXXXXXXXXX --whisper-model medium --max-audio-hours 0
+# Whisperのモデル・長さ上限を変える（既定: medium / 4時間超はスキップ。30分ごとに途中保存され、中断しても続きから再開）
+python scripts/transcribe.py --video-id XXXXXXXXXXX --whisper-model small --max-audio-hours 0
 ```
 
 **コミットするのは `public/data/transcripts` フォルダだけにする。**

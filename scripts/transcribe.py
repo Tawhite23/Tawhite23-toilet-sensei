@@ -110,7 +110,7 @@ def run(cmd: list, retries: int = 3, timeout: int = 5400) -> subprocess.Complete
 # （"Sign in to confirm you're not a bot"）で弾かれることがある。
 # 対策として、ボット判定を受けにくい player_client を順に試す。
 # 環境変数 YTDLP_PLAYER_CLIENTS で順序を上書きできる（例: "tv,android_vr,default"）。
-DEFAULT_CLIENTS = ["android_vr", "tv", "mweb", "web_safari", "default"]
+DEFAULT_CLIENTS = ["default", "visionos", "android_vr", "tv", "mweb", "web_safari"]
 BOT_HINTS = ("not a bot", "sign in to confirm", "confirm you", "cookies")
 
 
@@ -342,56 +342,75 @@ def parse_json3(path: Path) -> list:
 
 
 # ---------------------------------------------------------------- Whisper
-def download_audio(video_id: str, workdir: Path) -> Path:
-    url = f"https://www.youtube.com/watch?v={video_id}"
-    out = workdir / f"{video_id}.m4a"
-    run_ytdlp([
-        "-f", "bestaudio/best",
-        "-x", "--audio-format", "m4a", "--audio-quality", "5",
-        "-o", str(workdir / f"{video_id}.%(ext)s"),
-        url,
-    ], timeout=5400)
-    if out.exists():
-        return out
-    cands = [p for p in sorted(workdir.glob(f"{video_id}.*")) if p.is_file()]
-    if not cands:
-        # --ignore-no-formats-error のため exit 0 でもファイルが無いことがある。
-        # 多くは JSチャレンジ(EJS)を解けず音声形式が取得できていないケース。
-        raise RuntimeError(
-            "音声形式を取得できませんでした（JSチャレンジ未解決の可能性）。"
-            "yt-dlp を 'pip install -U \"yt-dlp[default]\"' で更新し、"
-            "Node 20+ か Deno がPATHにあるか確認してください"
-        )
-    return cands[0]
+# 長い配信は数時間かかるため、PIECE_SEC ごとに結果を保存し、中断しても続きから再開する
+WHISPER_CACHE = Path(tempfile.gettempdir()) / "otoile-whisper"
+PIECE_SEC = 1800
+# 口調の見本。これを渡すと句読点が付き、セリフの切れ目が安定する
+WHISPER_PROMPT = "はい、どうもこんにちは。お前ら、準備はいいか？よし、行くぞ！"
+# 無音や雑音に対して Whisper が勝手に作る決まり文句
+WHISPER_PHANTOMS = ("ご視聴ありがとうございました", "はい、どうもこんにちは。お前ら、準備はいいか")
 
 
-def whisper_words(audio: Path, model_size: str, compute_type: str) -> tuple:
-    """faster-whisper で語単位タイムスタンプ付きの文字起こしを行う。"""
-    from faster_whisper import WhisperModel  # 遅延import(字幕で済む場合は不要)
+def download_audio(video_id: str) -> Path:
+    WHISPER_CACHE.mkdir(parents=True, exist_ok=True)
+    def found():
+        return [p for p in WHISPER_CACHE.glob(f"{video_id}.*") if p.suffix not in (".json", ".part", ".ytdl")]
+    if not found():
+        # faster-whisper はどの音声形式も直接読めるので変換しない（ffmpeg も不要）
+        run_ytdlp(["-f", "bestaudio/best", "-o", str(WHISPER_CACHE / "%(id)s.%(ext)s"),
+                   f"https://www.youtube.com/watch?v={video_id}"], timeout=5400)
+    if not found():
+        raise RuntimeError("音声形式を取得できませんでした（yt-dlp を最新にし、Node 20+ がPATHにあるか確認）")
+    return found()[0]
 
-    log(f"whisper: model={model_size} compute_type={compute_type}")
-    model = WhisperModel(model_size, device="cpu", compute_type=compute_type)
-    segments, _info = model.transcribe(
-        str(audio),
-        language="ja",
-        word_timestamps=True,
-        vad_filter=True,
-        vad_parameters={"min_silence_duration_ms": 500},
-        beam_size=1,
-        condition_on_previous_text=False,
-    )
-    words = []
-    for seg in segments:
-        if seg.words:
-            for w in seg.words:
-                text = (w.word or "").strip()
+
+def tidy_whisper(text: str) -> str:
+    """叫び声などで同じ文字や短い語が延々と続く部分を縮め、文末に句点を補う。"""
+    text = re.sub(r"(.)\1{5,}", r"\1\1\1\1", text.strip())
+    text = re.sub(r"(.{2,8}?)\1{4,}", r"\1\1\1", text)
+    if not text or any(text.startswith(p) for p in WHISPER_PHANTOMS):
+        return ""
+    # 聞き取れない箇所では「※※′※※」「１１１＋１１１」のような羅列を出すことがある
+    body = re.sub(r"[\s、。,.!?！？…ー〜]", "", text)
+    letters = re.findall(r"[ぁ-んァ-ヶ一-龠々a-zA-Z]", body)
+    if "※" in text or "\ufffd" in text or len(letters) < len(body) * 0.6:
+        return ""
+    return text if text[-1] in SENT_END else text + "。"
+
+
+def whisper_words(video_id: str, model_size: str, compute_type: str) -> tuple:
+    """faster-whisper で文字起こしする。戻り値の各要素は1文ぶん（build_segments にそのまま渡せる）。"""
+    cache = WHISPER_CACHE / f"{video_id}.{model_size}.json"
+    state = load_json(cache, {"next": 0, "done": False, "words": []})
+    if not state["done"]:
+        from faster_whisper import BatchedInferencePipeline, WhisperModel, decode_audio  # 遅延import
+
+        rate = 16000
+        audio = decode_audio(str(download_audio(video_id)), sampling_rate=rate)
+        total = len(audio) / rate
+        model = BatchedInferencePipeline(WhisperModel(model_size, device="cpu", compute_type=compute_type))
+        while state["next"] < total:
+            base, began = state["next"], time.time()
+            piece = audio[int(base * rate):int((base + PIECE_SEC) * rate)]
+            segments, _info = model.transcribe(
+                piece, language="ja", batch_size=8, beam_size=1,
+                without_timestamps=False, condition_on_previous_text=False,
+                initial_prompt=WHISPER_PROMPT,
+                no_repeat_ngram_size=12,  # 長いループだけ止める。強い抑制は普通の言葉まで壊す
+                vad_filter=True,
+            )
+            for seg in segments:
+                text = tidy_whisper(seg.text or "")
                 if text:
-                    words.append({"start": float(w.start), "end": float(w.end), "text": text})
-        else:
-            text = (seg.text or "").strip()
-            if text:
-                words.append({"start": float(seg.start), "end": float(seg.end), "text": text})
-    return words, "whisper"
+                    state["words"].append({"start": base + float(seg.start),
+                                           "end": base + float(seg.end), "text": text})
+            state["next"] = base + PIECE_SEC
+            save_json(cache, state)
+            log(f"whisper {min(state['next'], total) / 60:.0f}/{total / 60:.0f}分"
+                f"（{len(piece) / rate / (time.time() - began):.1f}倍速）")
+        state["done"] = True
+        save_json(cache, state)
+    return state["words"], "whisper"
 
 
 # ---------------------------------------------------------------- セリフ整形
@@ -516,8 +535,7 @@ def process_one(video_id: str, meta: dict, args) -> dict:
             if args.max_audio_hours > 0 and hours > args.max_audio_hours:
                 raise SkipVideo(f"too long for whisper on CI ({hours:.1f}h > {args.max_audio_hours}h)")
             log(f"no subtitle: fall back to whisper ({hours:.1f}h)")
-            audio = download_audio(video_id, workdir)
-            words, source = whisper_words(audio, args.whisper_model, args.compute_type)
+            words, source = whisper_words(video_id, args.whisper_model, args.compute_type)
         if not words:
             raise SkipVideo("no words extracted")
 
@@ -561,7 +579,8 @@ def main() -> int:
     p.add_argument("--video-id", default="", help="1本だけ処理する videoId")
     p.add_argument("--force", action="store_true", help="既に処理済みでも再処理する")
     p.add_argument("--max", type=int, default=2, help="バッチ1実行あたりの最大本数(既定2)")
-    p.add_argument("--whisper-model", default="small", help="faster-whisper モデル(tiny/base/small/medium)")
+    p.add_argument("--whisper-model", default="medium",
+                   help="faster-whisper モデル(tiny/base/small/medium)。small は速いが誤認識が目立つ")
     p.add_argument("--compute-type", default="int8", help="faster-whisper compute_type")
     p.add_argument("--max-audio-hours", type=float, default=4.0,
                    help="Whisper実行を諦める長さ(時間)。0で無制限")
