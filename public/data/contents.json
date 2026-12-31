@@ -2,6 +2,15 @@
   {
     "date": "2027-01-03T06:30:00Z",
     "type": "live",
+    "title": "【マイクラ】全食材食べるまで終われません",
+    "videoId": "4ex91SE-CC4",
+    "thumbnail": "https://i.ytimg.com/vi/4ex91SE-CC4/maxresdefault.jpg?v=6b36a8a7",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2027-01-02T08:00:00Z",
+    "type": "live",
     "title": "年始特別企画全コース耐久",
     "videoId": "dvjsE3_9SGI",
     "thumbnail": "https://i.ytimg.com/vi/dvjsE3_9SGI/maxresdefault.jpg?v=6b2c046c",
@@ -9,12 +18,37 @@
     "status": "upcoming"
   },
   {
+    "date": "2027-01-01T06:00:00Z",
+    "type": "live",
+    "title": "【壺おじ】キレたら即終了",
+    "videoId": "2hdSaTNFYc0",
+    "thumbnail": "https://i.ytimg.com/vi/2hdSaTNFYc0/maxresdefault.jpg?v=6b36acc9",
+    "durationSec": 0,
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-31T13:06:22Z",
+    "type": "live",
+    "title": "【マイクラ】年越しハードコアよいお年を！そしてあけおめ！！",
+    "videoId": "ru-TwFM9blA",
+    "thumbnail": "https://i.ytimg.com/vi/ru-TwFM9blA/maxresdefault.jpg",
+    "durationSec": 12779
+  },
+  {
+    "date": "2026-12-31T09:00:30Z",
+    "type": "video",
+    "title": "たこ抜きで注文してもたこ焼きと呼ぶ理由 #たこ焼き #雑談 #shorts",
+    "videoId": "qPSnSePnkRQ",
+    "thumbnail": "https://i.ytimg.com/vi/qPSnSePnkRQ/maxresdefault.jpg",
+    "durationSec": 31
+  },
+  {
     "date": "2026-12-31T03:30:59Z",
     "type": "live",
     "title": "【マイクラ】年越し企画ダイヤ2027個集めるまで終われません",
     "videoId": "8oQGnkjRzCo",
-    "thumbnail": "https://i.ytimg.com/vi/8oQGnkjRzCo/maxresdefault.jpg?v=6b2c03b8",
-    "durationSec": 0
+    "thumbnail": "https://i.ytimg.com/vi/8oQGnkjRzCo/maxresdefault.jpg",
+    "durationSec": 24635
   },
   {
     "date": "2026-12-31T02:00:25Z",
