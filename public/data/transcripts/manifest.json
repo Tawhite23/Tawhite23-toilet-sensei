@@ -1697,7 +1697,7 @@
     "date": "2026-06-24T12:48:05Z",
     "thumbnail": "https://i.ytimg.com/vi/I1R34VPAv7A/maxresdefault.jpg",
     "durationSec": 7725,
-    "segmentCount": 942,
+    "segmentCount": 935,
     "source": "whisper"
   },
   {
@@ -3506,7 +3506,7 @@
     "date": "2026-02-11T01:09:10Z",
     "thumbnail": "https://i.ytimg.com/vi/Vw1AMDdK4r4/maxresdefault.jpg",
     "durationSec": 37689,
-    "segmentCount": 3214,
+    "segmentCount": 3207,
     "source": "whisper"
   },
   {
@@ -4190,7 +4190,7 @@
     "date": "2025-12-05T09:45:17Z",
     "thumbnail": "https://i.ytimg.com/vi/6yIdGiBpDMw/maxresdefault.jpg",
     "durationSec": 4758,
-    "segmentCount": 143,
+    "segmentCount": 142,
     "source": "whisper"
   },
   {
@@ -4955,7 +4955,7 @@
     "date": "2025-09-19T09:00:10Z",
     "thumbnail": "https://i.ytimg.com/vi/oKT9-uqv5lE/sddefault.jpg",
     "durationSec": 37874,
-    "segmentCount": 3088,
+    "segmentCount": 2965,
     "source": "whisper"
   },
   {
@@ -5000,7 +5000,7 @@
     "date": "2025-09-15T08:03:05Z",
     "thumbnail": "https://i.ytimg.com/vi/7q0T1lKUaMU/sddefault.jpg",
     "durationSec": 17405,
-    "segmentCount": 549,
+    "segmentCount": 533,
     "source": "whisper"
   },
   {
@@ -5081,7 +5081,7 @@
     "date": "2025-09-04T13:22:26Z",
     "thumbnail": "https://i.ytimg.com/vi/prlFiRZFgqg/sddefault.jpg",
     "durationSec": 10742,
-    "segmentCount": 546,
+    "segmentCount": 471,
     "source": "whisper"
   },
   {
@@ -5090,7 +5090,7 @@
     "date": "2025-09-03T13:18:53Z",
     "thumbnail": "https://i.ytimg.com/vi/iqsGfF6n6zU/sddefault.jpg",
     "durationSec": 11213,
-    "segmentCount": 439,
+    "segmentCount": 368,
     "source": "whisper"
   },
   {
@@ -5189,7 +5189,7 @@
     "date": "2025-08-24T03:17:18Z",
     "thumbnail": "https://i.ytimg.com/vi/6N7-JXAwGSQ/sddefault.jpg",
     "durationSec": 42896,
-    "segmentCount": 1838,
+    "segmentCount": 1681,
     "source": "whisper"
   },
   {
@@ -5207,7 +5207,7 @@
     "date": "2025-08-23T05:38:04Z",
     "thumbnail": "https://i.ytimg.com/vi/mks2mq8di1M/sddefault.jpg",
     "durationSec": 7553,
-    "segmentCount": 329,
+    "segmentCount": 236,
     "source": "whisper"
   },
   {
@@ -5216,7 +5216,7 @@
     "date": "2025-08-22T15:40:00Z",
     "thumbnail": "https://i.ytimg.com/vi/mJ5tYMdxYoM/sddefault.jpg",
     "durationSec": 42897,
-    "segmentCount": 1020,
+    "segmentCount": 455,
     "source": "whisper"
   }
 ]
