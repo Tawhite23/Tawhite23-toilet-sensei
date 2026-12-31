@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T02:31:12.879Z",
-  "segmentCount": 796509,
+  "generatedAt": "2026-12-31T02:45:12.688Z",
+  "segmentCount": 797055,
   "items": [
     {
       "text": "じゃねえんだよ",
@@ -73,8 +73,8 @@
       "text": "イケメン",
       "query": "イケメン",
       "group": "先生らしさ",
-      "count": 1175,
-      "videoCount": 264,
+      "count": 1176,
+      "videoCount": 265,
       "sample": {
         "videoId": "-HN9ecFJd6U",
         "start": 4698.52
