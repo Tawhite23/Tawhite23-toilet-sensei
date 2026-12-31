@@ -50,6 +50,9 @@ NEEDS_WHISPER = TRANSCRIPT_DIR / "needs-whisper.json"
 CONTENTS = DATA / "contents.json"
 EXCLUDE = SCRIPTS / "exclude.txt"
 
+# この本数だけボット判定で拒否されたら、同じIPで続けても無駄なので打ち切る
+MAX_BLOCKED = 3
+
 # セリフ整形のしきい値（指示: 40文字超 or 8秒超のときのみ分割）
 MAX_CHARS = 40
 MAX_SEC = 8.0
@@ -150,7 +153,8 @@ def ytdlp_supports(option: str) -> bool:
     return option in _help_cache
 
 
-def ytdlp_base(client: str = "", ignore_no_formats: bool = False) -> list:
+def ytdlp_base(client: str = "", ignore_no_formats: bool = False,
+               use_cookies: bool = True) -> list:
     cmd = [
         sys.executable, "-m", "yt_dlp",
         "--no-warnings", "--no-playlist",
@@ -178,7 +182,8 @@ def ytdlp_base(client: str = "", ignore_no_formats: bool = False) -> list:
         cmd += ["--ignore-no-formats-error"]
     if client and client != "default":
         cmd += ["--extractor-args", f"youtube:player_client={client}"]
-    cmd += cookie_args()
+    if use_cookies:
+        cmd += cookie_args()
     return cmd
 
 
@@ -233,38 +238,73 @@ class YtDlpBlocked(Exception):
 
 
 # ---------------------------------------------------------------- 字幕(timedtext)
+# 字幕の有無を正しく答えるクライアントだけを使う。
+# mweb / web_safari は字幕がある動画でも PO Token 無しでは「字幕なし」と返すため入れない。
+SUBTITLE_CLIENTS = ["android_vr", "visionos", "tv_samsung", "tv", "web_embedded"]
+
+
+class SubtitleBlocked(Exception):
+    """
+    YouTubeに拒否されて字幕の有無を確認できなかった。「字幕なし」とは別物。
+
+    以前は yt-dlp の終了コードだけを見ていた。--ignore-no-formats-error を付けると
+    ボット判定でも正常終了になるため、CIでは158回・延べ1,488本を「字幕なし」と誤記録し、
+    ジョブも成功扱いのままだった。必ず動画情報の中身で区別すること。
+    """
+
+
 def fetch_subtitle_words(video_id: str, workdir: Path) -> tuple:
     """
     yt-dlp で日本語字幕(json3)を取得し、語(または字幕イベント)列を返す。
-    戻り値: (words, source) / 取得できなければ (None, None)
+    戻り値: (words, source) / 動画は見えるが字幕が無ければ (None, None)
+    確認自体ができなければ SubtitleBlocked
       words = [{"start": float, "end": float, "text": str}, ...]
       source = "subtitle" | "auto-subtitle"
     """
-    url = f"https://www.youtube.com/watch?v={video_id}"
-    for kind, flag in (("subtitle", "--write-subs"), ("auto-subtitle", "--write-auto-subs")):
-        out_dir = workdir / kind
+    reasons = []
+    for client in SUBTITLE_CLIENTS:
+        out_dir = workdir / f"subs-{client}"
         out_dir.mkdir(parents=True, exist_ok=True)
-        extra = [
-            "--skip-download", flag,
-            "--sub-langs", "ja,ja-JP,ja-orig,ja.*",
-            "--sub-format", "json3",
+        # Cookie は渡さない。有効なCookieがあると android_vr / visionos は
+        # yt-dlp に黙って除外され、何も取れずに終わる
+        cmd = ytdlp_base(client, ignore_no_formats=True, use_cookies=False)
+        cmd.remove("--no-warnings")  # 拒否された理由は警告にしか出ない
+        cmd += [
+            "--skip-download", "--write-info-json",
+            "--write-subs", "--write-auto-subs",
+            "--sub-langs", "ja-orig,ja,ja-JP", "--sub-format", "json3",
             "-o", str(out_dir / "%(id)s.%(ext)s"),
-            url,
+            f"https://www.youtube.com/watch?v={video_id}",
         ]
         try:
-            run_ytdlp(extra, timeout=900, ignore_no_formats=True)
-        except YtDlpBlocked as e:
-            log(f"{kind} fetch failed: {e}")
+            proc = subprocess.run(cmd, capture_output=True, text=True,
+                                  encoding="utf-8", errors="replace", timeout=300)
+        except subprocess.TimeoutExpired:
+            reasons.append(f"{client}: timeout")
             continue
-        files = sorted(out_dir.glob("*.json3")) + sorted(out_dir.glob("*.json"))
-        if not files:
-            log(f"{kind}: not available")
+
+        info = load_json(out_dir / f"{video_id}.info.json", {})
+        manual = [k for k in (info.get("subtitles") or {}) if k.startswith("ja")]
+        auto = [k for k in (info.get("automatic_captions") or {}) if k.startswith("ja")]
+        if manual or auto:
+            files = sorted(out_dir.glob("*.json3"))  # ja-orig が ja より先に並ぶ
+            words = parse_json3(files[0]) if files else []
+            if words:
+                source = "subtitle" if manual else "auto-subtitle"
+                log(f"{source}: {len(words)} tokens (player_client={client})")
+                return words, source
+            reasons.append(f"{client}: 字幕はあるがダウンロードできない")
             continue
-        words = parse_json3(files[0])
-        if words:
-            log(f"{kind}: {len(words)} tokens from {files[0].name}")
-            return words, kind
-    return None, None
+        # 再生情報(formats。最低でもシークバー画像が入る)が返っていれば、
+        # 動画は正常に見えていて字幕だけが無い、と言い切れる
+        if info.get("formats"):
+            log(f"字幕なしを確認 (player_client={client})")
+            return None, None
+        lines = proc.stderr.splitlines()
+        bot = [l for l in lines if any(h in l.lower() for h in BOT_HINTS)]
+        about = bot or [l for l in lines if video_id in l] or lines
+        reasons.append(f"{client}: {about[-1][:160] if about else '応答が空'}")
+    raise SubtitleBlocked(" / ".join(reasons))
 
 
 def parse_json3(path: Path) -> list:
@@ -653,6 +693,8 @@ def main() -> int:
     attempted = 0
     succeeded = 0
     deferred = 0      # 字幕なしで手元PC実行に回した本数（失敗ではない）
+    bot_blocked = 0   # うちボット判定によるもの
+    blocked = 0       # YouTubeに拒否されて確認できなかった本数（記録は変えない）
     fail_kinds: list = []  # 全滅時にどの種類の失敗だったか集計する（bot / format / other）
 
     for vid in targets:
@@ -670,6 +712,16 @@ def main() -> int:
                 continue
         try:
             entry = process_one(vid, meta, args)
+        except SubtitleBlocked as e:
+            # 字幕の有無は不明のまま。needs-whisper にも failures にも書かず次回また調べる
+            blocked += 1
+            log(f"{vid}: YouTubeに拒否され確認できず: {e}")
+            # 非公開の動画なども「確認できない」になるため、打ち切りはボット判定だけで数える
+            bot_blocked += any(h in str(e).lower() for h in BOT_HINTS)
+            if bot_blocked >= MAX_BLOCKED:
+                log("このIPからは取得できないと判断し、残りは次回に回します")
+                break
+            continue
         except NoSubtitle as e:
             deferred += 1
             log(f"{vid}: 字幕なし → 手元PCでのWhisper処理に回します（{e}）")
@@ -735,7 +787,15 @@ def main() -> int:
     # CIがボット判定で毎回全滅していても静かに「正常終了」していたのが本来の問題だったため、
     # ここでジョブを失敗させ、GitHub Actionsの失敗通知(赤いX・既定でメール通知)で気づけるようにする。
     # 「字幕なしで見送った」だけの回は失敗ではない（CIの正常な動作）
-    real_attempts = attempted - deferred
+    if blocked:
+        # CIのIPが拒否されるのは直しようがなく、取得は手元PCの自動実行
+        # (scripts/auto-transcribe.mjs)が担う。毎晩失敗メールを出しても対処できないので、
+        # 実行結果の画面に警告を出すだけにする。
+        msg = f"YouTubeに拒否され {blocked}本の字幕を確認できませんでした（字幕なしとは記録していません）"
+        log(f"WARNING: {msg}")
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::warning title=字幕を取得できません::{msg}", flush=True)
+    real_attempts = attempted - deferred - blocked
     if real_attempts <= 0:
         return 0
     if real_attempts > 0 and succeeded == 0:
