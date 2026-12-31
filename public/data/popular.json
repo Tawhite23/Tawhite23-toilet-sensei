@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T01:24:48.239Z",
-  "segmentCount": 794321,
+  "generatedAt": "2026-12-31T01:38:10.210Z",
+  "segmentCount": 794939,
   "items": [
     {
       "text": "じゃねえんだよ",
       "query": "じゃねえんだよ",
       "group": "口ぐせ",
-      "count": 2731,
-      "videoCount": 425,
+      "count": 2733,
+      "videoCount": 426,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 3578.24
@@ -40,8 +40,8 @@
       "text": "舐めてんだろ",
       "query": "舐めてんだろ",
       "group": "口ぐせ",
-      "count": 242,
-      "videoCount": 146,
+      "count": 245,
+      "videoCount": 147,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 6009.24
@@ -172,8 +172,8 @@
       "text": "お腹空いた",
       "query": "お腹空いた",
       "group": "よく話すこと",
-      "count": 267,
-      "videoCount": 132,
+      "count": 268,
+      "videoCount": 133,
       "sample": {
         "videoId": "-KlRv16gKJE",
         "start": 1964.8
