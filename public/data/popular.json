@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T02:57:30.489Z",
-  "segmentCount": 797494,
+  "generatedAt": "2026-12-31T03:10:19.548Z",
+  "segmentCount": 798129,
   "items": [
     {
       "text": "じゃねえんだよ",
       "query": "じゃねえんだよ",
       "group": "口ぐせ",
-      "count": 2734,
-      "videoCount": 427,
+      "count": 2735,
+      "videoCount": 428,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 3578.24
@@ -29,8 +29,8 @@
       "text": "ふざけんな",
       "query": "ふざけんな",
       "group": "口ぐせ",
-      "count": 729,
-      "videoCount": 312,
+      "count": 731,
+      "videoCount": 313,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 288.68
@@ -51,8 +51,8 @@
       "text": "やらかした",
       "query": "やらかした",
       "group": "口ぐせ",
-      "count": 862,
-      "videoCount": 311,
+      "count": 863,
+      "videoCount": 312,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 6794.88
