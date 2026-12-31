@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T02:04:10.899Z",
-  "segmentCount": 795567,
+  "generatedAt": "2026-12-31T02:31:12.879Z",
+  "segmentCount": 796509,
   "items": [
     {
       "text": "じゃねえんだよ",
       "query": "じゃねえんだよ",
       "group": "口ぐせ",
-      "count": 2733,
-      "videoCount": 426,
+      "count": 2734,
+      "videoCount": 427,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 3578.24
@@ -84,8 +84,8 @@
       "text": "高身長",
       "query": "高身長",
       "group": "先生らしさ",
-      "count": 33,
-      "videoCount": 27,
+      "count": 34,
+      "videoCount": 28,
       "sample": {
         "videoId": "0B_G6oVKFJA",
         "start": 5573.68
@@ -150,8 +150,8 @@
       "text": "バイト",
       "query": "バイト",
       "group": "よく話すこと",
-      "count": 1035,
-      "videoCount": 240,
+      "count": 1036,
+      "videoCount": 241,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 6613.08
