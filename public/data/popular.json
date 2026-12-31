@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T04:12:14.704Z",
-  "segmentCount": 801190,
+  "generatedAt": "2026-12-31T04:54:11.146Z",
+  "segmentCount": 803330,
   "items": [
     {
       "text": "じゃねえんだよ",
       "query": "じゃねえんだよ",
       "group": "口ぐせ",
-      "count": 2742,
-      "videoCount": 430,
+      "count": 2745,
+      "videoCount": 431,
       "sample": {
         "videoId": "--0yC0G3Ukk",
         "start": 3578.24
@@ -29,8 +29,8 @@
       "text": "ふざけんな",
       "query": "ふざけんな",
       "group": "口ぐせ",
-      "count": 731,
-      "videoCount": 313,
+      "count": 732,
+      "videoCount": 314,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 288.68
@@ -139,8 +139,8 @@
       "text": "嫁",
       "query": "嫁が",
       "group": "よく話すこと",
-      "count": 1186,
-      "videoCount": 262,
+      "count": 1188,
+      "videoCount": 263,
       "sample": {
         "videoId": "-HN9ecFJd6U",
         "start": 2414.2
@@ -150,8 +150,8 @@
       "text": "バイト",
       "query": "バイト",
       "group": "よく話すこと",
-      "count": 1036,
-      "videoCount": 241,
+      "count": 1045,
+      "videoCount": 242,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 6613.08
@@ -172,8 +172,8 @@
       "text": "お腹空いた",
       "query": "お腹空いた",
       "group": "よく話すこと",
-      "count": 269,
-      "videoCount": 134,
+      "count": 273,
+      "videoCount": 135,
       "sample": {
         "videoId": "-KlRv16gKJE",
         "start": 1964.8
