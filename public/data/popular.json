@@ -1,546 +1,237 @@
 {
-  "version": 1,
-  "generatedAt": "2026-12-30T23:59:22.208Z",
-  "segmentCount": 663742,
+  "version": 2,
+  "generatedAt": "2026-12-30T23:25:39.596Z",
+  "segmentCount": 793765,
   "items": [
     {
-      "text": "マジで",
-      "count": 20991,
-      "videoCount": 458,
+      "text": "じゃねえんだよ",
+      "query": "じゃねえんだよ",
+      "group": "口ぐせ",
+      "count": 2731,
+      "videoCount": 425,
       "sample": {
         "videoId": "--0yC0G3Ukk",
-        "start": 492.64
+        "start": 3578.24
       }
     },
     {
-      "text": "やって",
-      "count": 15039,
-      "videoCount": 458,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 24
-      }
-    },
-    {
-      "text": "いいよ",
-      "count": 12238,
-      "videoCount": 456,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 851.32
-      }
-    },
-    {
-      "text": "これで",
-      "count": 10550,
-      "videoCount": 458,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 704.36
-      }
-    },
-    {
-      "text": "してる",
-      "count": 10343,
-      "videoCount": 459,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 215.16
-      }
-    },
-    {
-      "text": "えっと",
-      "count": 10250,
-      "videoCount": 454,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 1612
-      }
-    },
-    {
-      "text": "お前ら",
-      "count": 9344,
-      "videoCount": 433,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 1147.96
-      }
-    },
-    {
-      "text": "ここに",
-      "count": 8725,
-      "videoCount": 437,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 569.76
-      }
-    },
-    {
-      "text": "行こう",
-      "count": 8379,
-      "videoCount": 447,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 353.48
-      }
-    },
-    {
-      "text": "シールドを",
-      "count": 7817,
-      "videoCount": 96,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 591.72
-      }
-    },
-    {
-      "text": "それは",
-      "count": 7770,
-      "videoCount": 455,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 346.88
-      }
-    },
-    {
-      "text": "そうだ",
-      "count": 7766,
-      "videoCount": 453,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2226.64
-      }
-    },
-    {
-      "text": "あった",
-      "count": 7681,
-      "videoCount": 451,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 28.96
-      }
-    },
-    {
-      "text": "しよう",
-      "count": 6967,
-      "videoCount": 454,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2968.84
-      }
-    },
-    {
-      "text": "します",
-      "count": 6687,
-      "videoCount": 454,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 492.64
-      }
-    },
-    {
-      "text": "普通に",
-      "count": 5433,
-      "videoCount": 441,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 1157.96
-      }
-    },
-    {
-      "text": "敵がいる",
-      "count": 5428,
-      "videoCount": 111,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 530.48
-      }
-    },
-    {
-      "text": "あれだ",
-      "count": 5149,
-      "videoCount": 440,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2217.08
-      }
-    },
-    {
-      "text": "しない",
-      "count": 5143,
-      "videoCount": 442,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 353.48
-      }
-    },
-    {
-      "text": "まあまあ",
-      "count": 5111,
-      "videoCount": 419,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 375.2
-      }
-    },
-    {
-      "text": "もう1",
-      "count": 4366,
-      "videoCount": 444,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 1250.44
-      }
-    },
-    {
-      "text": "どうし",
-      "count": 4062,
-      "videoCount": 437,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2198.08
-      }
-    },
-    {
-      "text": "さすがに",
-      "count": 4052,
-      "videoCount": 431,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 28.96
-      }
-    },
-    {
-      "text": "なんだ",
-      "count": 3892,
-      "videoCount": 447,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 422.96
-      }
-    },
-    {
-      "text": "したら",
-      "count": 3822,
-      "videoCount": 444,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 1886.56
-      }
-    },
-    {
-      "text": "こいつら",
-      "count": 3439,
-      "videoCount": 380,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2829.68
-      }
-    },
-    {
-      "text": "ケアパッケージ",
-      "count": 3305,
-      "videoCount": 96,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 672.76
-      }
-    },
-    {
-      "text": "はいはい",
-      "count": 3225,
-      "videoCount": 293,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2536.96
-      }
-    },
-    {
-      "text": "行くか",
-      "count": 3194,
-      "videoCount": 409,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 738.32
-      }
-    },
-    {
-      "text": "言われ",
-      "count": 3145,
-      "videoCount": 402,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 5126.4
-      }
-    },
-    {
-      "text": "あんの",
-      "count": 3129,
-      "videoCount": 433,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2042.64
-      }
-    },
-    {
-      "text": "あるよ",
-      "count": 3115,
-      "videoCount": 410,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2500.28
-      }
-    },
-    {
-      "text": "ありがとうござい",
-      "count": 2960,
-      "videoCount": 411,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 3842.64
-      }
-    },
-    {
-      "text": "お願いし",
-      "count": 2950,
-      "videoCount": 392,
-      "sample": {
-        "videoId": "-6gN1Vo6coA",
-        "start": 855.28
-      }
-    },
-    {
-      "text": "こっちに",
-      "count": 2879,
-      "videoCount": 271,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 908.96
-      }
-    },
-    {
-      "text": "された",
-      "count": 2875,
-      "videoCount": 387,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 617.88
-      }
-    },
-    {
-      "text": "リロード中",
-      "count": 2631,
-      "videoCount": 97,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 535.76
-      }
-    },
-    {
-      "text": "確かに",
-      "count": 2582,
-      "videoCount": 380,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2161.96
-      }
-    },
-    {
-      "text": "やろう",
-      "count": 2572,
-      "videoCount": 424,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 28.96
-      }
-    },
-    {
-      "text": "今日は",
-      "count": 2501,
-      "videoCount": 423,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 5199.64
-      }
-    },
-    {
-      "text": "撃たれ",
-      "count": 2489,
-      "videoCount": 165,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 820.44
-      }
-    },
-    {
-      "text": "リングの",
-      "count": 2414,
-      "videoCount": 101,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 1214.92
-      }
-    },
-    {
-      "text": "こっから",
-      "count": 2367,
-      "videoCount": 363,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2931.2
-      }
-    },
-    {
-      "text": "教えて",
-      "count": 2336,
-      "videoCount": 398,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 1543.56
-      }
-    },
-    {
-      "text": "リチャージ中",
-      "count": 2191,
-      "videoCount": 100,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 831.76
-      }
-    },
-    {
-      "text": "わかん",
-      "count": 2119,
-      "videoCount": 419,
+      "text": "なんでやねん",
+      "query": "なんでやねん",
+      "group": "口ぐせ",
+      "count": 424,
+      "videoCount": 199,
       "sample": {
         "videoId": "-5hlTzW9a08",
-        "start": 1480.96
+        "start": 3232.08
       }
     },
     {
-      "text": "やばいやばい",
-      "count": 2106,
-      "videoCount": 275,
+      "text": "ふざけんな",
+      "query": "ふざけんな",
+      "group": "口ぐせ",
+      "count": 729,
+      "videoCount": 312,
       "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2746.32
+        "videoId": "-5hlTzW9a08",
+        "start": 288.68
       }
     },
     {
-      "text": "やりたい",
-      "count": 2068,
-      "videoCount": 383,
+      "text": "舐めてんだろ",
+      "query": "舐めてんだろ",
+      "group": "口ぐせ",
+      "count": 242,
+      "videoCount": 146,
       "sample": {
         "videoId": "--0yC0G3Ukk",
-        "start": 7134.68
+        "start": 6009.24
       }
     },
     {
-      "text": "敵を発見",
-      "count": 2023,
-      "videoCount": 96,
+      "text": "やらかした",
+      "query": "やらかした",
+      "group": "口ぐせ",
+      "count": 859,
+      "videoCount": 310,
       "sample": {
         "videoId": "--0yC0G3Ukk",
-        "start": 575.88
+        "start": 6794.88
+      }
+    },
+    {
+      "text": "うるせえ",
+      "query": "うるせえ",
+      "group": "口ぐせ",
+      "count": 890,
+      "videoCount": 287,
+      "sample": {
+        "videoId": "-6gN1Vo6coA",
+        "start": 13583.36
+      }
+    },
+    {
+      "text": "イケメン",
+      "query": "イケメン",
+      "group": "先生らしさ",
+      "count": 1175,
+      "videoCount": 264,
+      "sample": {
+        "videoId": "-aKGeu-0qMs",
+        "start": 1012.4
+      }
+    },
+    {
+      "text": "高身長",
+      "query": "高身長",
+      "group": "先生らしさ",
+      "count": 33,
+      "videoCount": 27,
+      "sample": {
+        "videoId": "0B_G6oVKFJA",
+        "start": 5573.68
+      }
+    },
+    {
+      "text": "俺天才",
+      "query": "俺天才",
+      "group": "先生らしさ",
+      "count": 60,
+      "videoCount": 47,
+      "sample": {
+        "videoId": "2q4KsdjZkD8",
+        "start": 4563.52
+      }
+    },
+    {
+      "text": "俺最強",
+      "query": "俺最強",
+      "group": "先生らしさ",
+      "count": 70,
+      "videoCount": 51,
+      "sample": {
+        "videoId": "-aKGeu-0qMs",
+        "start": 11391.2
+      }
+    },
+    {
+      "text": "説教",
+      "query": "説教",
+      "group": "先生らしさ",
+      "count": 293,
+      "videoCount": 64,
+      "sample": {
+        "videoId": "-aKGeu-0qMs",
+        "start": 9132.6
+      }
+    },
+    {
+      "text": "お兄ちゃん",
+      "query": "お兄ちゃん",
+      "group": "先生らしさ",
+      "count": 418,
+      "videoCount": 113,
+      "sample": {
+        "videoId": "-6gN1Vo6coA",
+        "start": 6573.48
+      }
+    },
+    {
+      "text": "嫁",
+      "query": "嫁が",
+      "group": "よく話すこと",
+      "count": 1182,
+      "videoCount": 261,
+      "sample": {
+        "videoId": "-aKGeu-0qMs",
+        "start": 1219.44
+      }
+    },
+    {
+      "text": "バイト",
+      "query": "バイト",
+      "group": "よく話すこと",
+      "count": 1035,
+      "videoCount": 240,
+      "sample": {
+        "videoId": "-5hlTzW9a08",
+        "start": 6613.08
+      }
+    },
+    {
+      "text": "寝坊",
+      "query": "寝坊",
+      "group": "よく話すこと",
+      "count": 211,
+      "videoCount": 68,
+      "sample": {
+        "videoId": "06-0a8ziG18",
+        "start": 2711.64
+      }
+    },
+    {
+      "text": "お腹空いた",
+      "query": "お腹空いた",
+      "group": "よく話すこと",
+      "count": 267,
+      "videoCount": 132,
+      "sample": {
+        "videoId": "-KlRv16gKJE",
+        "start": 1964.8
+      }
+    },
+    {
+      "text": "唐揚げ",
+      "query": "唐揚げ",
+      "group": "よく話すこと",
+      "count": 175,
+      "videoCount": 57,
+      "sample": {
+        "videoId": "0ym3Apo7otY",
+        "start": 3127.24
+      }
+    },
+    {
+      "text": "納豆",
+      "query": "納豆",
+      "group": "よく話すこと",
+      "count": 182,
+      "videoCount": 69,
+      "sample": {
+        "videoId": "-KlRv16gKJE",
+        "start": 5133.24
       }
     },
     {
       "text": "ハードコア",
-      "count": 2001,
-      "videoCount": 211,
+      "query": "ハードコア",
+      "group": "よく話すこと",
+      "count": 2330,
+      "videoCount": 264,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 1735.72
       }
     },
     {
-      "text": "武器を",
-      "count": 1926,
-      "videoCount": 117,
+      "text": "ニョッキ",
+      "query": "ニョッキ",
+      "group": "よく話すこと",
+      "count": 1663,
+      "videoCount": 154,
       "sample": {
         "videoId": "--0yC0G3Ukk",
-        "start": 633.32
+        "start": 1345.48
       }
     },
     {
-      "text": "みんなが",
-      "count": 1872,
-      "videoCount": 327,
+      "text": "ドリームファクトリー",
+      "query": "ドリームファクトリー",
+      "group": "よく話すこと",
+      "count": 67,
+      "videoCount": 21,
       "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 405.72
-      }
-    },
-    {
-      "text": "手に入れ",
-      "count": 1832,
-      "videoCount": 311,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 971.64
-      }
-    },
-    {
-      "text": "つけて",
-      "count": 1817,
-      "videoCount": 369,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 831.76
-      }
-    },
-    {
-      "text": "どこだ",
-      "count": 1804,
-      "videoCount": 354,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 738.32
-      }
-    },
-    {
-      "text": "書いて",
-      "count": 1775,
-      "videoCount": 361,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2341.72
-      }
-    },
-    {
-      "text": "自分の",
-      "count": 1761,
-      "videoCount": 377,
-      "sample": {
-        "videoId": "-5hlTzW9a08",
-        "start": 638.2
-      }
-    },
-    {
-      "text": "すれば",
-      "count": 1736,
-      "videoCount": 383,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 1612
-      }
-    },
-    {
-      "text": "危ねえ",
-      "count": 1736,
-      "videoCount": 341,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 5024.04
-      }
-    },
-    {
-      "text": "なるほどね",
-      "count": 1706,
-      "videoCount": 373,
-      "sample": {
-        "videoId": "--0yC0G3Ukk",
-        "start": 2004.48
+        "videoId": "0q7oAcGVBBM",
+        "start": 10693.96
       }
     }
   ]

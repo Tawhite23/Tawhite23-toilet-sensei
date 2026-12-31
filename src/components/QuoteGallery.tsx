@@ -1,101 +1,85 @@
 "use client"
 import { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import { useRouter, useSearchParams } from "next/navigation"
-import { fetchTranscript, fetchTranscriptManifest } from "@/lib/data"
-import type { Transcript } from "@/lib/types"
-import { fetchQuoteGallery, fmtTime, type QuoteHit } from "@/lib/quoteSearch"
+import { fetchQuotes, fetchTranscript } from "@/lib/data"
+import type { QuoteItem, QuotesFile, Transcript } from "@/lib/types"
+import { fmtTime } from "@/lib/quoteSearch"
 import QuotePlayerModal from "./QuotePlayerModal"
 
 /**
- * 名言集（五十音索引つき）。
- * - 名言候補は Cloudflare Worker + D1 から取得する（以前は quotes.json を丸ごと読んでいた）。
- *   行の絞り込みと並び順はサーバ側で処理する。画面側で並べ替えると
- *   「取得済みの範囲の中だけ」が対象になり、取りこぼすため。
- * - キーワード検索と違い、こちらは「頻度が低くても印象的な、長さのある言い切り」を集めたもの
- * - 行の選択は ?row= と双方向同期（シェア用）。再生モーダルは ?v= / ?t=
- * - 名言集タブを開いたときに初めて quotes.json を取得する
+ * 名言集。
+ * - 載せる発言は scripts/meigen.json で人が選んだもの（自動抽出はしない）。
+ *   テーマ別に引ける。数百件なので quotes.json を丸ごと読み、画面側で絞り込む
+ * - テーマの選択は ?theme= と双方向同期（シェア用）。再生モーダルは ?v= / ?t=
+ * - 言った秒数が特定できている発言はその場面から再生、できていないものは配信を開くだけにする
  */
 
-const ROWS = ["あ", "か", "さ", "た", "な", "は", "ま", "や", "ら", "わ", "その他"] as const
-type SortMode = "score" | "newest" | "long"
+type SortMode = "pick" | "newest"
 
-/** 一度に描画する件数。件数自体は制限せず、描画だけ小分けにして軽く保つ */
+/** 一度に描画する件数 */
 const PAGE = 60
+
+type TimedQuote = QuoteItem & { segmentId: number; start: number }
+const isTimed = (q: QuoteItem): q is TimedQuote => q.start != null && q.segmentId != null
 
 export default function QuoteGallery() {
   const router = useRouter()
   const params = useSearchParams()
-  const urlRow = params.get("row") ?? ""
 
-  const [items, setItems] = useState<QuoteHit[] | null>(null)
-  const [rows, setRows] = useState<Record<string, number>>({})
-  const [row, setRow] = useState(urlRow)
-  const [sort, setSort] = useState<SortMode>("score")
+  const [data, setData] = useState<QuotesFile | null>(null)
   const [loading, setLoading] = useState(true)
+  const [theme, setTheme] = useState(params.get("theme") ?? "")
+  const [sort, setSort] = useState<SortMode>("pick")
   const [limit, setLimit] = useState(PAGE)
-  /** videoId -> タイトル（quotes.json は転送量削減のためタイトルを持たない） */
-  const [titles, setTitles] = useState<Record<string, string>>({})
 
   const [texts, setTexts] = useState<Record<string, Transcript>>({})
   const fetching = useRef<Set<string>>(new Set())
   const [modal, setModal] = useState<{ videoId: string; segId: number; start: number } | null>(null)
 
-  // タイトルは manifest から引く（名言データ側は転送量削減のため持たない）
   useEffect(() => {
     let alive = true
-    fetchTranscriptManifest().then((m) => {
+    fetchQuotes().then((q) => {
       if (!alive) return
-      const t: Record<string, string> = {}
-      for (const it of m ?? []) t[it.videoId] = it.title
-      setTitles(t)
+      setData(q)
+      setLoading(false)
     })
     return () => {
       alive = false
     }
   }, [])
 
-  // 行・並び順が変わるたびにサーバから取り直す
-  useEffect(() => {
-    const ac = new AbortController()
-    setLoading(true)
-    fetchQuoteGallery({ row: row || undefined, sort, signal: ac.signal })
-      .then((q) => {
-        setItems(q.items)
-        // 行ごとの件数は索引UIで使う。絞り込んでも全体の件数が返る
-        if (Object.keys(q.rows).length) setRows(q.rows)
-      })
-      .finally(() => setLoading(false))
-    return () => ac.abort()
-  }, [row, sort])
-
   const syncUrl = useCallback(
-    (next: { row?: string; v?: string; t?: string }) => {
+    (next: Record<string, string>) => {
       const sp = new URLSearchParams(Array.from(params.entries()))
       sp.set("tab", "meigen") // 名言集タブ（"quotes"にするとキーワード検索へ飛んでしまう）
-      const set = (k: string, val?: string) => {
-        if (val === undefined) return
-        if (val) sp.set(k, val)
+      for (const [k, v] of Object.entries(next)) {
+        if (v) sp.set(k, v)
         else sp.delete(k)
       }
-      set("row", next.row)
-      set("v", next.v)
-      set("t", next.t)
       router.replace(`/calendar/?${sp.toString()}`, { scroll: false })
     },
     [params, router]
   )
 
-  const selectRow = (r: string) => {
-    const next = row === r ? "" : r
-    setRow(next)
-    setLimit(PAGE) // 絞り込みを変えたら先頭から
-    syncUrl({ row: next })
+  const selectTheme = (t: string) => {
+    setTheme(t)
+    setLimit(PAGE)
+    syncUrl({ theme: t })
   }
 
-  // 絞り込みと並び替えはサーバ側で済んでいるので、ここでは何もしない
-  const shown = useMemo(() => items ?? [], [items])
+  const counts = useMemo(() => {
+    const c: Record<string, number> = {}
+    for (const q of data?.items ?? []) c[q.theme] = (c[q.theme] ?? 0) + 1
+    return c
+  }, [data])
 
-  /** 実際に描画するぶん（ページ読み込みを軽く保つため小分けにする） */
+  // 共有URLのテーマが今は存在しない場合は「すべて」として扱う
+  const active = counts[theme] ? theme : ""
+
+  const shown = useMemo(() => {
+    const list = (data?.items ?? []).filter((q) => !active || q.theme === active)
+    return sort === "newest" ? [...list].sort((a, b) => b.date.localeCompare(a.date)) : list
+  }, [data, active, sort])
   const visible = useMemo(() => shown.slice(0, limit), [shown, limit])
 
   // モーダル対象の本文を遅延取得（前後の発言表示のため）
@@ -109,9 +93,9 @@ export default function QuoteGallery() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [modal?.videoId])
 
-  const openModal = (q: QuoteHit) => {
-    setModal({ videoId: q.videoId, segId: q.segmentId, start: q.start })
-    syncUrl({ v: q.videoId, t: String(Math.floor(q.start)) })
+  const openModal = (videoId: string, segId: number, start: number) => {
+    setModal({ videoId, segId, start })
+    syncUrl({ v: videoId, t: String(Math.floor(start)) })
   }
   const closeModal = () => {
     setModal(null)
@@ -120,117 +104,94 @@ export default function QuoteGallery() {
 
   // モーダルの「前/次」用に、表示中の並びをそのまま渡す
   const flatHits = useMemo(
-    () => visible.map((q) => ({ videoId: q.videoId, segId: q.segmentId })),
+    () =>
+      visible
+        .filter(isTimed)
+        .map((q) => ({ videoId: q.videoId, segId: q.segmentId, start: q.start })),
     [visible]
   )
 
   if (loading) return <Skeleton />
 
-  if (!items?.length) {
+  if (!data?.items.length) {
     return (
       <p className="rounded-2xl border border-dashed border-base-700 p-6 text-center text-sm text-ink-dim">
-        名言データの生成待ちです。文字起こしが増えると、ここに名言が並びます。
+        名言を読み込めませんでした。時間をおいて開き直してください。
       </p>
     )
   }
 
   return (
     <div className="space-y-5">
-      <p className="text-xs leading-relaxed text-ink-dim">
-        配信の中から「らしい」発言を自動で抽出したコーナーです。読みの頭文字で引けます。
-      </p>
-
-      {/* 五十音索引 */}
-      <div>
-        <div className="mb-2 flex items-center justify-between">
-          <p className="text-[11px] font-bold tracking-[0.2em] text-ink-dim">五十音索引</p>
-          {row && (
+      <ul className="flex flex-wrap gap-2" aria-label="テーマで絞り込む">
+        {["", ...data.themes].map((t) => (
+          <li key={t || "all"}>
             <button
-              onClick={() => selectRow(row)}
-              className="text-[11px] text-ink-dim underline underline-offset-4 hover:text-ink"
+              onClick={() => selectTheme(t)}
+              aria-pressed={active === t}
+              className={`rounded-full border px-4 py-2 text-sm font-bold transition-colors ${
+                active === t
+                  ? "border-accent bg-base-700 text-accent"
+                  : "border-base-700 bg-base-800 text-ink hover:border-accent"
+              }`}
             >
-              すべて表示
-            </button>
-          )}
-        </div>
-        <ul className="flex flex-wrap gap-1.5">
-          {ROWS.map((r) => {
-            const n = rows[r] ?? 0
-            const active = row === r
-            return (
-              <li key={r}>
-                <button
-                  onClick={() => selectRow(r)}
-                  disabled={n === 0}
-                  aria-pressed={active}
-                  className={`min-w-[2.75rem] rounded-lg border px-2 py-2 text-sm font-bold transition-colors ${
-                    active
-                      ? "border-accent bg-base-700 text-accent"
-                      : n === 0
-                        ? "border-transparent text-ink-dim opacity-30"
-                        : "border-base-700 bg-base-800 text-ink hover:border-accent"
-                  }`}
-                >
-                  {r}
-                  <span className="ml-1 text-[10px] font-normal opacity-60">{n}</span>
-                </button>
-              </li>
-            )
-          })}
-        </ul>
-      </div>
-
-      {/* 並び順 */}
-      <div className="flex flex-wrap items-center gap-2 text-xs">
-        <select
-          value={sort}
-          onChange={(e) => {
-            setSort(e.target.value as SortMode)
-            setLimit(PAGE)
-          }}
-          aria-label="並び順"
-          className="rounded-full border border-base-700 bg-base-800 px-3 py-1.5 text-ink-dim focus:border-accent"
-        >
-          <option value="score">おすすめ順</option>
-          <option value="newest">新しい順</option>
-          <option value="long">長い順</option>
-        </select>
-        <span className="text-ink-dim">
-          {row ? `「${row}行」` : "全"} {shown.length.toLocaleString()} 件
-          {visible.length < shown.length && `（${visible.length}件表示中）`}
-        </span>
-      </div>
-
-      {/* 名言カード */}
-      <ul className="grid gap-3 sm:grid-cols-2">
-        {visible.map((q) => (
-          <li key={`${q.videoId}#${q.segmentId}`}>
-            <button
-              onClick={() => openModal(q)}
-              className="flex h-full w-full flex-col justify-between gap-2 rounded-2xl border border-base-700 bg-base-800 p-4 text-left transition-colors hover:border-accent"
-            >
-              <p className="text-[15px] font-medium leading-relaxed">
-                <span aria-hidden="true" className="mr-1 text-accent">
-                  “
-                </span>
-                {q.text}
-                <span aria-hidden="true" className="ml-1 text-accent">
-                  ”
-                </span>
-              </p>
-              <span className="flex flex-wrap items-center gap-x-2 text-[11px] text-ink-dim">
-                <span className="rounded border border-base-700 px-1.5 py-0.5 font-mono text-accent">
-                  {fmtTime(q.start)}
-                </span>
-                <span className="truncate">{titles[q.videoId] ?? q.videoId}</span>
-                <span>{(q.date || "").slice(0, 10)}</span>
-                {q.picked && (
-                  <span className="rounded-full border border-accent px-1.5 py-0.5 text-accent">推し</span>
-                )}
+              {t || "すべて"}
+              <span className="ml-1.5 text-[10px] font-normal opacity-60">
+                {t ? counts[t] ?? 0 : data.items.length}
               </span>
             </button>
           </li>
         ))}
+      </ul>
+
+      <select
+        value={sort}
+        onChange={(e) => {
+          setSort(e.target.value as SortMode)
+          setLimit(PAGE)
+        }}
+        aria-label="並び順"
+        className="rounded-full border border-base-700 bg-base-800 px-3 py-1.5 text-xs text-ink-dim focus:border-accent"
+      >
+        <option value="pick">おすすめ順</option>
+        <option value="newest">新しい順</option>
+      </select>
+
+      <ul className="grid gap-3 sm:grid-cols-2">
+        {visible.map((q) => {
+          const card =
+            "flex h-full w-full flex-col justify-between gap-3 rounded-2xl border border-base-700 bg-base-800 p-4 text-left transition-colors hover:border-accent"
+          const body = (
+            <>
+              <span className="text-base font-bold leading-relaxed">{q.text}</span>
+              <span className="flex min-w-0 items-center gap-2 text-[11px] text-ink-dim">
+                <span className="shrink-0 rounded border border-base-700 px-1.5 py-0.5 text-accent">
+                  {isTimed(q) ? `▶ ${fmtTime(q.start)}` : "配信を開く ↗"}
+                </span>
+                <span className="min-w-0 truncate">{q.title}</span>
+                <span className="shrink-0">{q.date.replace(/-/g, "/")}</span>
+              </span>
+            </>
+          )
+          return (
+            <li key={q.id} className="min-w-0">
+              {isTimed(q) ? (
+                <button onClick={() => openModal(q.videoId, q.segmentId, q.start)} className={card}>
+                  {body}
+                </button>
+              ) : (
+                <a
+                  href={`https://www.youtube.com/watch?v=${q.videoId}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={card}
+                >
+                  {body}
+                </a>
+              )}
+            </li>
+          )
+        })}
       </ul>
 
       {visible.length < shown.length && (
@@ -239,15 +200,10 @@ export default function QuoteGallery() {
             onClick={() => setLimit((n) => n + PAGE)}
             className="rounded-full border border-base-700 bg-base-800 px-6 py-2.5 text-sm font-bold text-ink-dim hover:border-accent hover:text-accent"
           >
-            もっと見る（残り {(shown.length - visible.length).toLocaleString()} 件）
+            もっと見る（残り {shown.length - visible.length} 件）
           </button>
         </div>
       )}
-
-      <p className="border-t border-base-700 pt-4 text-[11px] leading-relaxed text-ink-dim">
-        ※ 本サイトは非公式のファンサイトです。文字起こしはAIによる自動生成のため、
-        誤認識・聞き取り誤りを含みます。名言の抽出も自動判定なので、正確な内容は元の配信アーカイブをご確認ください。
-      </p>
 
       {modal && (
         <QuotePlayerModal
@@ -258,10 +214,7 @@ export default function QuoteGallery() {
           parts={[]}
           flatHits={flatHits}
           onClose={closeModal}
-          onJump={(videoId, segId, start) => {
-            setModal({ videoId, segId, start })
-            syncUrl({ v: videoId, t: String(Math.floor(start)) })
-          }}
+          onJump={openModal}
         />
       )}
     </div>
@@ -271,14 +224,14 @@ export default function QuoteGallery() {
 function Skeleton() {
   return (
     <div className="space-y-5" aria-busy="true" aria-label="名言を読み込み中">
-      <div className="flex flex-wrap gap-1.5">
-        {Array.from({ length: 11 }).map((_, i) => (
-          <div key={i} className="h-10 w-11 animate-pulse rounded-lg bg-base-800" />
+      <div className="flex flex-wrap gap-2">
+        {Array.from({ length: 7 }).map((_, i) => (
+          <div key={i} className="h-10 w-24 animate-pulse rounded-full bg-base-800" />
         ))}
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
         {Array.from({ length: 6 }).map((_, i) => (
-          <div key={i} className="h-28 animate-pulse rounded-2xl bg-base-800" />
+          <div key={i} className="h-24 animate-pulse rounded-2xl bg-base-800" />
         ))}
       </div>
     </div>

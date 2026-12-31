@@ -28,7 +28,8 @@ export default function QuotePlayerModal({
   startSec?: number
   transcript?: Transcript
   parts: string[]
-  flatHits: { videoId: string; segId: number }[]
+  /** start が分かっているなら渡す。無いと本文が届くまで先頭から再生されてしまう */
+  flatHits: { videoId: string; segId: number; start?: number }[]
   onClose: () => void
   onJump: (videoId: string, segId: number, start: number) => void
 }) {
@@ -43,12 +44,13 @@ export default function QuotePlayerModal({
   const prev = pos > 0 ? flatHits[pos - 1] : null
   const next = pos >= 0 && pos < flatHits.length - 1 ? flatHits[pos + 1] : null
 
-  const jumpTo = (target: { videoId: string; segId: number } | null) => {
+  const jumpTo = (target: { videoId: string; segId: number; start?: number } | null) => {
     if (!target) return
     const s =
-      target.videoId === videoId
+      target.start ??
+      (target.videoId === videoId
         ? segments.find((x) => x.id === target.segId)?.start ?? 0
-        : 0
+        : 0)
     onJump(target.videoId, target.segId, s)
   }
 
@@ -105,14 +107,14 @@ export default function QuotePlayerModal({
             disabled={!prev}
             className="rounded-full border border-base-700 px-3 py-1.5 text-ink-dim hover:border-accent hover:text-ink disabled:opacity-40"
           >
-            ← 前のヒット
+            ← 前へ
           </button>
           <button
             onClick={() => jumpTo(next)}
             disabled={!next}
             className="rounded-full border border-base-700 px-3 py-1.5 text-ink-dim hover:border-accent hover:text-ink disabled:opacity-40"
           >
-            次のヒット →
+            次へ →
           </button>
           <a
             href={`https://www.youtube.com/watch?v=${videoId}&t=${start}s`}

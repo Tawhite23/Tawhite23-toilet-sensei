@@ -148,22 +148,14 @@ for (const file of files) {
 await flush()
 
 // ---- 名言集 -------------------------------------------------------------
-// quotes.json は毎回まるごと作り直される性質なので、差分ではなく総入れ替えにする。
-//
-// ただし「新しく投入する配信が1本も無い」ときは名言も変わらないため、
-// 総入れ替えを行わない。毎日走るワークフローから呼ばれるので、
-// ここで無条件に出すと変化が無い日でも3千行以上を書き込み続けることになり、
-// D1無料枠(10万行/日)を無駄に消費してしまう。
-const quotes = videoCount > 0 ? await readJson(path.join(DATA, "quotes.json"), null) : null
-if (!videoCount) {
-  console.log("新規配信が無いため名言集の再投入はスキップします")
-}
-if (quotes?.items?.length) {
+// チャットボットの口調の材料に使う（画面の名言集は quotes.json を直接読む）。
+// 人が選んだ数百件だけなので、毎回まるごと入れ替えてもD1無料枠への影響は無視できる。
+const quotes = await readJson(path.join(DATA, "quotes.json"), null)
+if (quotes?.version === 2 && quotes.items.length) {
   const lines = ["DELETE FROM quotes;"]
   for (const it of quotes.items) {
-    const id = `${it.videoId}#${it.segmentId}`
     lines.push(
-      `INSERT OR REPLACE INTO quotes(id,vid,sid,st,txt,ymd,row,score,picked) VALUES(${q(id)},${q(it.videoId)},${n(it.segmentId)},${n(it.start)},${q(it.text)},${q(it.date)},${q(it.row)},${n(it.score)},${it.picked ? 1 : 0});`
+      `INSERT INTO quotes(id,vid,sid,st,txt,ymd,row,score,picked) VALUES(${q(it.id)},${q(it.videoId)},${n(it.segmentId ?? -1)},${n(it.start ?? 0)},${q(it.text)},${q(it.date)},${q(it.theme)},0,1);`
     )
   }
   await writeFile(path.join(OUT, "quotes.sql"), lines.join("\n") + "\n", "utf8")

@@ -110,40 +110,39 @@ export interface SearchIndexFile {
   year?: string
 }
 
-/** quotes.json: 自動抽出した名言候補（五十音索引つき） */
+/** quotes.json: 名言集。scripts/meigen.json で選んだ発言に、配信内の秒数を付けたもの */
 export interface QuoteItem {
+  id: string
   text: string
+  theme: string
   videoId: string
-  /** 転送量削減のため quotes.json には持たせない（manifest.json から引く） */
-  title?: string
+  title: string
+  /** YYYY-MM-DD */
   date: string
-  segmentId: number
-  start: number
-  /** 同上（row の算出に使うだけなので出力しない） */
-  yomi?: string | null
-  /** 五十音の行（あ/か/さ/た/な/は/ま/や/ら/わ/その他） */
-  row: string
-  score: number
-  /** scripts/quote-picks.json で手動指定された「推し名言」 */
-  picked?: boolean
+  /** 文字起こしの中で場所を特定できなかった発言は null */
+  segmentId: number | null
+  start: number | null
 }
 export interface QuotesFile {
+  /** 2 = 選定制。1 は廃止した自動抽出版で、形が違うため読み込まない */
   version: number
   generatedAt: string | null
-  segmentCount: number
-  /** 行ごとの件数（索引UI用） */
-  rows: Record<string, number>
+  themes: string[]
   items: QuoteItem[]
 }
 
-/** popular.json: よく出るキーワード/口癖ランキング */
+/** popular.json: キーワード検索のチップ。載せる言葉は scripts/catchphrases.json で決める */
 export interface PopularPhrase {
   text: string
+  /** 押したときの検索語。1文字の言葉は索引に載らないため text と分けている */
+  query: string
+  group: string
   count: number
   videoCount: number
   sample: { videoId: string; start: number }
 }
 export interface PopularFile {
+  /** 2 = 選定制。1 は廃止した頻度順の自動集計版なので読み込まない */
   version: number
   generatedAt: string | null
   segmentCount: number

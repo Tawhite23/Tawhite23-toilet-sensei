@@ -284,7 +284,7 @@ data-transcripts.yml（1日1回 / 手動実行）
                                   → public/data/transcripts/<videoId>.json, manifest.json
   2. scripts/build-search-index.mjs  全セリフ → MiniSearch書き出し（本文は含めない）
                                   → public/data/search-index.json
-  3. scripts/build-popular.mjs    kuromoji形態素解析 + 2〜4gram集計
+  3. scripts/build-popular.mjs    scripts/catchphrases.json の言葉を数える
                                   → public/data/popular.json
   4. public/data/** のみコミット（deploy.yml は起動しない = 再デプロイ不要）
 ```
@@ -301,8 +301,8 @@ data-transcripts.yml（1日1回 / 手動実行）
 | `public/data/transcripts/failures.json` | 取得に失敗した動画と連続失敗回数（3回でバッチ対象から一旦外れます） |
 | `public/data/transcripts/needs-whisper.json` | 字幕が無くCIでは処理できない動画（手元PCでの実行待ちリスト） |
 | `public/data/search-index.json` | MiniSearchの書き出しインデックス。セグメント総数が12万を超えると `search-index-<年>.json` に自動分割 |
-| `public/data/popular.json` | 頻出キーワード/口癖ランキング（フロントは上位20件をチップ表示） |
-| `public/data/quotes.json` | 名言集（五十音索引つき）。**キーワード検索とは無関係**で、こちらは表示用の候補集。五十音の1行あたり最大400件（`MAX_PER_ROW`） |
+| `public/data/popular.json` | キーワード検索のチップ。載せる言葉は `scripts/catchphrases.json` で決める（頻度の自動集計はしない） |
+| `public/data/quotes.json` | 名言集。載せる発言は `scripts/meigen.json` で選び、配信内の秒数だけ文字起こしから自動で付ける |
 
 ### ローカルでの実行方法
 
@@ -310,7 +310,7 @@ data-transcripts.yml（1日1回 / 手動実行）
 # 依存（Python 3.11+ / ffmpeg / Node 20+ が必要）
 pip install -r scripts/requirements.txt   # yt-dlp[default] = EJSスクリプト同梱
 sudo apt-get install -y ffmpeg      # macOS: brew install ffmpeg / Windows: winget install Gyan.FFmpeg
-npm ci                              # minisearch / kuromoji
+npm ci
 
 # 未処理アーカイブを2本まで文字起こし（字幕優先 → 無ければWhisper）
 python scripts/transcribe.py --max 2
@@ -463,7 +463,8 @@ git add public/data && git commit -m "chore(data): add transcripts" && git push
 ### 運用メモ
 
 - **掲載を止めたい配信**: `scripts/exclude.txt` に `videoId` を1行追記して `update-transcripts` を手動実行すると、`transcripts/<id>.json` と `manifest.json` のエントリが削除され、検索インデックスからも消えます（以後、処理対象にもなりません）。
-- **人気セリフの調整**: `scripts/stopwords.txt` に除外したいフレーズを1行ずつ追記して再生成します（最初は空でOK）。
+- **キーワードの調整**: `scripts/catchphrases.json` を編集してpushすると自動で反映されます。
+- **名言の追加・削除**: `scripts/meigen.json` の `items` に `{ "theme", "text", "videoId" }` を足す（消す）だけです。秒数は自動で付き、違うときは `"start": 秒` で上書きできます。
 - **処理時間**: 字幕が取得できる配信は数十秒で完了します。字幕が無くWhisperにフォールバックする場合はCPU実行のため長時間かかるため、1実行あたり最大2本、4時間を超える配信は自動スキップ（`skipped.json` に記録）としています。長尺を処理したい場合は手元PCで `--max-audio-hours 0` を付けて実行し、生成された `public/data/transcripts/` をコミットするのが確実です。
 - **音声ファイル**はワークフロー内の一時ディレクトリに置き、処理後に必ず破棄します（リポジトリにはコミットされません）。
 

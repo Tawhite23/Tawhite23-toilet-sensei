@@ -6,14 +6,18 @@ import type { PopularPhrase } from "@/lib/types"
 
 /**
  * ホームの発見性導線カード。
- * popular.json（軽量）だけを読み、よく出るキーワードを2〜3個チップで見せて
+ * popular.json（軽量）だけを読み、先生のキーワードを2〜3個チップで見せて
  * /calendar?tab=quotes&q=... へ送る。検索インデックス本体は読み込まない。
  */
 export default function QuoteSearchCard() {
   const [items, setItems] = useState<PopularPhrase[]>([])
 
   useEffect(() => {
-    fetchPopular().then((p) => setItems(p?.items?.slice(0, 3) ?? []))
+    fetchPopular().then((p) => {
+      // 種類が偏らないよう、グループごとに先頭の1つずつを出す
+      const items = p?.items ?? []
+      setItems(items.filter((it, i) => items.findIndex((x) => x.group === it.group) === i))
+    })
   }, [])
 
   return (
@@ -38,13 +42,13 @@ export default function QuoteSearchCard() {
                 onClick={(e) => {
                   e.preventDefault()
                   e.stopPropagation()
-                  window.location.href = `/calendar/?tab=quotes&q=${encodeURIComponent(p.text)}`
+                  window.location.href = `/calendar/?tab=quotes&q=${encodeURIComponent(p.query)}`
                 }}
                 onKeyDown={(e) => {
                   if (e.key === "Enter" || e.key === " ") {
                     e.preventDefault()
                     e.stopPropagation()
-                    window.location.href = `/calendar/?tab=quotes&q=${encodeURIComponent(p.text)}`
+                    window.location.href = `/calendar/?tab=quotes&q=${encodeURIComponent(p.query)}`
                   }
                 }}
                 className="inline-block cursor-pointer rounded-full border border-base-700 px-2.5 py-1 text-[11px] text-ink-dim hover:border-accent hover:text-accent"

@@ -3,6 +3,7 @@ import type {
   ContentItem,
   LiveStatus,
   PopularFile,
+  QuotesFile,
   Report,
   Transcript,
   TranscriptManifest,
@@ -59,11 +60,13 @@ export const fetchWiki = () => getJson<WikiFile>("wiki.json", 3600)
 /** 文字起こし済み配信の一覧 */
 export const fetchTranscriptManifest = () =>
   getJson<TranscriptManifest>("transcripts/manifest.json", 3600)
-// 検索インデックスと名言集は Cloudflare Worker + D1 へ移行済み。
-// src/lib/quoteSearch.ts の searchQuotes / fetchQuoteGallery を使うこと。
-// （search-index.json は最大97MBまで肥大する見込みだったため廃止した）
-/** よく出るキーワード/口癖ランキング */
-export const fetchPopular = () => getJson<PopularFile>("popular.json", 3600)
+// 全文検索は Cloudflare Worker + D1。src/lib/quoteSearch.ts の searchQuotes を使うこと。
+/** 旧形式のデータが配信されている間は、壊れた表示をせず「データなし」として扱う */
+const onlyV2 = <T extends { version: number }>(f: T | null) => (f?.version === 2 ? f : null)
+/** キーワード検索のチップ */
+export const fetchPopular = () => getJson<PopularFile>("popular.json", 3600).then(onlyV2)
+/** 名言集 */
+export const fetchQuotes = () => getJson<QuotesFile>("quotes.json", 3600).then(onlyV2)
 /** 1配信ぶんの発言本文（検索ヒット表示時に遅延取得する） */
 export const fetchTranscript = (videoId: string) =>
   getJson<Transcript>(`transcripts/${encodeURIComponent(videoId)}.json`, 3600)

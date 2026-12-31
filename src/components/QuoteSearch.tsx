@@ -260,24 +260,28 @@ export default function QuoteSearch() {
         </span>
       </div>
 
-      {/* よく出るキーワードのチップ（検索窓の直下・クリックで検索） */}
+      {/* 先生のキーワード（検索窓の直下・クリックで検索） */}
       {popular.length > 0 && (
-        <div>
-          <p className="mb-2 text-[11px] font-bold tracking-[0.2em] text-ink-dim">よく出るキーワード</p>
-          <ul className="flex flex-wrap gap-2">
-            {popular.slice(0, 20).map((p) => (
-              <li key={p.text}>
-                <button
-                  onClick={() => runQuery(p.text)}
-                  className="rounded-full border border-base-700 bg-base-800 px-3 py-1.5 text-xs text-ink-dim transition-colors hover:border-accent hover:text-accent"
-                >
-                  {p.text}
-                  <span className="ml-1.5 text-[10px] opacity-60">{p.count}</span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <dl className="space-y-2.5">
+          {Array.from(new Set(popular.map((p) => p.group))).map((group) => (
+            <div key={group} className="gap-3 sm:flex sm:items-baseline">
+              <dt className="mb-1.5 w-24 shrink-0 text-xs font-bold text-ink-dim sm:mb-0">{group}</dt>
+              <dd className="flex flex-wrap gap-2">
+                {popular
+                  .filter((p) => p.group === group)
+                  .map((p) => (
+                    <button
+                      key={p.text}
+                      onClick={() => runQuery(p.query)}
+                      className="rounded-full border border-base-700 bg-base-800 px-3 py-1.5 text-xs text-ink transition-colors hover:border-accent hover:text-accent"
+                    >
+                      {p.text}
+                    </button>
+                  ))}
+              </dd>
+            </div>
+          ))}
+        </dl>
       )}
 
       {/* 絞り込み / 並び順 */}
@@ -362,12 +366,12 @@ export default function QuoteSearch() {
           </p>
           {popular.length > 0 && (
             <>
-              <p className="mt-4 text-xs text-ink-dim">こちらはよく出るキーワードです：</p>
+              <p className="mt-4 text-xs text-ink-dim">こちらの言葉でも探せます：</p>
               <ul className="mt-2 flex flex-wrap justify-center gap-2">
                 {popular.slice(0, 10).map((p) => (
                   <li key={p.text}>
                     <button
-                      onClick={() => runQuery(p.text)}
+                      onClick={() => runQuery(p.query)}
                       className="rounded-full border border-base-700 bg-base-800 px-3 py-1.5 text-xs text-ink-dim hover:border-accent hover:text-accent"
                     >
                       {p.text}

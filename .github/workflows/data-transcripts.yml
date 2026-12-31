@@ -96,7 +96,7 @@ jobs:
             echo "cookies: not set (player_client fallback only)"
           fi
 
-      - name: Install Node deps (minisearch / kuromoji)
+      - name: Install Node deps
         run: npm ci
 
       # 診断専用ステップ（diagnose=true のときだけ動く）。

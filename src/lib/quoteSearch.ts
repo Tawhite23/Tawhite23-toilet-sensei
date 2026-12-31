@@ -64,46 +64,6 @@ export async function searchQuotes(
   }
 }
 
-/** 名言集1件ぶん */
-export interface QuoteHit extends SearchHit {
-  row: string
-  score: number
-  picked: boolean
-}
-
-export interface QuotesResult {
-  rows: Record<string, number>
-  items: QuoteHit[]
-}
-
-/** 名言集APIを叩く */
-export async function fetchQuoteGallery(
-  opts: {
-    row?: string
-    sort?: "score" | "newest" | "long"
-    limit?: number
-    signal?: AbortSignal
-  } = {}
-): Promise<QuotesResult> {
-  const base = site.liveApiBaseUrl?.replace(/\/$/, "")
-  if (!base) return { rows: {}, items: [] }
-  // 1行あたりの最大が400件なので、既定400なら行を選んだ状態では全件が入る
-  const sp = new URLSearchParams({ limit: String(opts.limit ?? 400) })
-  if (opts.row) sp.set("row", opts.row)
-  if (opts.sort) sp.set("sort", opts.sort)
-  try {
-    const res = await fetch(`${base}/api/quotes?${sp.toString()}`, { signal: opts.signal })
-    if (!res.ok) return { rows: {}, items: [] }
-    const data = (await res.json()) as QuotesResult
-    return {
-      rows: data.rows ?? {},
-      items: Array.isArray(data.items) ? data.items : [],
-    }
-  } catch {
-    return { rows: {}, items: [] }
-  }
-}
-
 /** mm:ss / h:mm:ss */
 export function fmtTime(sec: number): string {
   const s = Math.max(0, Math.floor(sec))

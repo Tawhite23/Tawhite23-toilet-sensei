@@ -1,4 +1,4 @@
-# 文字起こし(transcripts/)がpushされたら、検索インデックス・よく出るキーワード・名言集を
+# 文字起こし(transcripts/)がpushされたら、検索チップのキーワード・名言集を
 # 自動で再生成してコミットする。
 #
 # ねらい:
@@ -26,9 +26,9 @@ on:
       - "public/data/transcripts/**"
       - "scripts/build-popular.mjs"
       - "scripts/build-quotes.mjs"
-      - "scripts/stopwords.txt"
       - "scripts/exclude.txt"
-      - "scripts/quote-picks.json"
+      - "scripts/meigen.json"
+      - "scripts/catchphrases.json"
   workflow_dispatch:
 concurrency:
   # data-transcripts.yml と同じデータを書くのでグループを共有し、同時実行を避ける
