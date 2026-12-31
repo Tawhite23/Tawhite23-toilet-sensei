@@ -5092,5 +5092,14 @@
     "durationSec": 37864,
     "segmentCount": 1508,
     "source": "auto-subtitle"
+  },
+  {
+    "videoId": "mks2mq8di1M",
+    "title": "APEX ランクプラチナ2まで頑張る",
+    "date": "2025-08-23T05:38:04Z",
+    "thumbnail": "https://i.ytimg.com/vi/mks2mq8di1M/sddefault.jpg",
+    "durationSec": 7553,
+    "segmentCount": 329,
+    "source": "whisper"
   }
 ]
