@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T00:11:59.907Z",
-  "segmentCount": 793765,
+  "generatedAt": "2026-12-31T01:13:27.597Z",
+  "segmentCount": 793856,
   "items": [
     {
       "text": "じゃねえんだよ",
@@ -18,8 +18,8 @@
       "text": "なんでやねん",
       "query": "なんでやねん",
       "group": "口ぐせ",
-      "count": 424,
-      "videoCount": 199,
+      "count": 425,
+      "videoCount": 200,
       "sample": {
         "videoId": "-5hlTzW9a08",
         "start": 3232.08
