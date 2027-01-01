@@ -117,5 +117,12 @@
     "totalDurationSec": 290484,
     "subscriberCount": 2,
     "viewCount": 72
+  },
+  "2027-01": {
+    "liveCount": 0,
+    "videoCount": 0,
+    "totalDurationSec": 0,
+    "subscriberCount": 474,
+    "viewCount": 520265
   }
 }
