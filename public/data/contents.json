@@ -36,13 +36,28 @@
     "status": "upcoming"
   },
   {
-    "date": "2027-01-02T08:30:00Z",
+    "date": "2027-01-02T12:07:42Z",
     "type": "live",
-    "title": "年始特別企画全コース耐久",
-    "videoId": "dvjsE3_9SGI",
-    "thumbnail": "https://i.ytimg.com/vi/dvjsE3_9SGI/maxresdefault.jpg?v=6b2c046c",
-    "durationSec": 0,
-    "status": "upcoming"
+    "title": "おトイレカート8デラックス",
+    "videoId": "7hZ052J3nGE",
+    "thumbnail": "https://i.ytimg.com/vi/7hZ052J3nGE/maxresdefault.jpg?v=6b38de9b",
+    "durationSec": 0
+  },
+  {
+    "date": "2027-01-02T09:00:20Z",
+    "type": "video",
+    "title": "#マイクラ #マイクラ参加型 #マインクラフト スケルトンとの年越しについて",
+    "videoId": "7tHi93UsdhE",
+    "thumbnail": "https://i.ytimg.com/vi/7tHi93UsdhE/maxresdefault.jpg",
+    "durationSec": 33
+  },
+  {
+    "date": "2027-01-02T09:00:10Z",
+    "type": "video",
+    "title": "今年は絶対死なないと言った男の、年越しの末路 #マイクラ #マインクラフト #shorts",
+    "videoId": "TTdXt4eXwwc",
+    "thumbnail": "https://i.ytimg.com/vi/TTdXt4eXwwc/maxresdefault.jpg",
+    "durationSec": 28
   },
   {
     "date": "2027-01-01T09:00:05Z",
